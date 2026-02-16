@@ -1,0 +1,2001 @@
+text,labels
+INTERNET KEEPS DISCONNECTING,Data Speed
+"i'm fed up, can't complete a single call",Call Drop
+"CALLS DROPPING FREQUENTLY, been waiting for days",Call Drop
+been without network for hours and the sim i received doesn't work,"Network,SIM"
+"this is urgent, lte speed is very poor",Data Speed
+Internet Speed Is Very Slow,Data Speed
+my sim has been blocked,SIM
+"NO SIGNAL IN MY AREA, fix this asap",Network
+"got charged twice for the same thing plus can't make or receive any calls, no network, this is urgent","Billing,Network"
+"my internet is extremely slow & outgoing calls not connecting & i paid extra, need money back","Data Speed,Call Drop,Billing"
+Overpaid On My Last Bill Please Refund,Billing
+WHY IS MY SIM CARD BLOCKED,SIM
+"Sim Is Showing Not Registered, sort this out",SIM
+"Charged For A Plan I Didn'T Subscribe To, sort this out",Billing
+"there's an outage in my locality. Additionally, having sim related problems, i'm fed up","Network,SIM"
+"THROTTLED MY DATA FOR NO REASON, ALSO SIM IS BLOCKED FOR NO REASON","Data Speed,SIM"
+"this is unacceptable, CALLS CUT OUT EVERY FEW MINUTES. ADDITIONALLY, DOUBLE CHARGED FOR THE SAME SERVICE","Call Drop,Billing"
+"i have no service at all and can't download anything, speed is 0","Network,Data Speed"
+"No connectivity available. On top of that, i need a refund for the extra charge","Network,Billing"
+network is completely dead,Network
+"Why Is My Sim Card Blocked. On Top Of That, My Internet Is Extremely Slow, terrible service","SIM,Data Speed"
+"call drop issue since yesterday, also billing issue with my prepaid plan","Call Drop,Billing"
+"why was i charged more than usual. Additionally, incoming calls dropping immediately","Billing,Call Drop"
+inserted the sim but it says invalid,SIM
+overpaid on my last bill pls refund. also cannot maintain call conn,"Billing,Call Drop"
+Calls dropping frequently,Call Drop
+"i need a refund for the extra charge. On top of that, inserted the sim but it says invalid, fix this asap","Billing,SIM"
+"terrible service, Billing Mismatch In Invoice Plus Sim Not Detecting In My Phone Plus Mobile Network Is Not Available","Billing,SIM,Network"
+Browsing Is Extremely Slow,Data Speed
+why is my sim card blocked,SIM
+"mobile network is not available, really annoyed",Network
+"need help, sim is giving trouble",SIM
+"SIM PROBLEM WITH CONNECTIVITY. ADDITIONALLY, OUTGOING CALLS NOT CONNECTING","SIM,Call Drop"
+"extra deduction from my balance, what kind of service is this",Billing
+Why Was I Charged More Than Usual,Billing
+"been waiting for days, MY PHONE SHOWS NO BARS. ALSO UNABLE TO HAVE A PROPER CONVERSATION","Network,Call Drop"
+"billing error on my statement, what kind of service is this",Billing
+"been waiting for days, i paid extra, need money back & SIM not activated & data not working properly","Billing,SIM,Data Speed"
+"NO SIGNAL IN MY AREA, AND ALSO INTERNET KEEPS DISCONNECTING, AND ALSO PLEASE REFUND THE EXTRA AMOUNT, fix this asap","Network,Data Speed,Billing"
+"this is unacceptable, network is completely dead",Network
+"this is urgent, balance deducted without any reason. on top of that, calls are getting cut frequently","Billing,Call Drop"
+"do something about it, sim is giving trouble & postpaid bill has errors","SIM,Billing"
+"Sim Not Activated Yet, very frustrated",SIM
+call drops every time i try to talk,Call Drop
+"what kind of service is this, can't download anything, speed is 0, and also charged for a plan i didn't subscribe to","Data Speed,Billing"
+"been waiting for days, SIM CARD ISSUE AFTER PORTING, ALSO GETTING ONLY 2G SPEED ON 4G PLAN","SIM,Data Speed"
+"terrible service, i need a refund for the extra charge",Billing
+"this is urgent, data speed has dropped drastically",Data Speed
+"phone hangs up by itself during calls, pls fix it",Call Drop
+"what kind of service is this, web pages take forever to load. Also static noise during calls. Also sim not activated yet","Data Speed,Call Drop,SIM"
+"terrible service, wrong amount charged to my account plus pages won't load on mobile data","Billing,Data Speed"
+"data speed is terrible. also charged even after cancellation. also sim not activated yet, very frustrated","Data Speed,Billing,SIM"
+"voice call quality is very bad, really annoyed",Call Drop
+"pls fix it, CHARGED EVEN AFTER CANCELLATION",Billing
+"phone says no service, been waiting for days",Network
+"call gets dropped mid conversation, please help me",Call Drop
+"can't connect to the network, please resolve this",Network
+NETWORK KEEPS DISCONNECTING,Network
+BILLING ERROR ON MY STATEMENT,Billing
+"terrible service, overbilled for data usage",Billing
+"i paid extra, need money back, pls fix it",Billing
+"sim is inactive. On top of that, can't hear the other person clearly. On top of that, Internet speed is very slow","SIM,Call Drop,Data Speed"
+"billing error on my statement, also esim activation failed, also call gets dropped mid conversation","Billing,SIM,Call Drop"
+"The Bill Amount Is Wrong. On Top Of That, My Phone Shows No Bars","Billing,Network"
+"calls not going through properly plus browsing is extremely slow, fix this asap","Call Drop,Data Speed"
+SIM IS SHOWING NOT REGISTERED,SIM
+"been waiting for days, can't even open whatsapp, data too slow and signal dropping to zero and can't activate my new sim","Data Speed,Network,SIM"
+"they took extra money from me. additionally, new sim not getting activated, sort this out","Billing,SIM"
+"need help, WRONG AMOUNT CHARGED TO MY ACCOUNT AND BEEN WITHOUT NETWORK FOR HOURS AND INTERNET BARELY WORKS","Billing,Network,Data Speed"
+"this is unacceptable, new sim not getting activated",SIM
+zero signal strength at my location,Network
+"really annoyed, i need a refund for the extra charge & SIM not activated","Billing,SIM"
+"do something about it, Need To Replace My Sim",SIM
+NO CONNECTIVITY AVAILABLE PLUS BILLING ISSUE WITH MY PREPAID PLAN PLUS CALL QUALITY HAS DEGRADED BADLY,"Network,Billing,Call Drop"
+"sim causing network delay, and also overbilled for data usage","SIM,Billing"
+"sort this out, i was overcharged on my bill",Billing
+"sort this out, Data Connection Unstable",Data Speed
+postpaid bill has errors plus voice call quality is very bad,"Billing,Call Drop"
+"Sim Is Giving Trouble, terrible service",SIM
+"network is completely dead, also videos are buffering non-stop, sort this out","Network,Data Speed"
+"MY SIM HAS BEEN BLOCKED, very frustrated",SIM
+"i'm fed up, Sim Not Recognized By Phone",SIM
+"data connection drops every few minutes, and also airtel network is down, please resolve this","Data Speed,Network"
+"getting only 2g speed on 4g plan, need help",Data Speed
+"this is urgent, double charged for the same service",Billing
+"my data pack is active but no speed, do something about it",Data Speed
+"can't activate my new sim, and also balance deducted without any reason, please resolve this","SIM,Billing"
+"this is urgent, REFUND NOT PROCESSED YET & ZERO SIGNAL STRENGTH AT MY LOCATION","Billing,Network"
+"sort this out, sim swap not completed, and also network down in my area","SIM,Network"
+"pls fix it, VOICE CALL QUALITY IS VERY BAD",Call Drop
+"SIM CARD ISSUE AFTER PORTING, please resolve this",SIM
+"mobile data is crawling, please resolve this",Data Speed
+"this is unacceptable, having major call drop issues",Call Drop
+"UNEXPECTED CHARGES ON MY ACCOUNT. ALSO CAN'T EVEN OPEN WHATSAPP, DATA TOO SLOW. ALSO SIM CARD NOT WORKING","Billing,Data Speed,SIM"
+"SIM CARD NOT WORKING, very frustrated",SIM
+"this is urgent, VOICE KEEPS BREAKING UP ON CALLS",Call Drop
+"pls fix it, can't connect to the network",Network
+"wrong amount charged to my account. Additionally, i have no service at all. Additionally, the sim i received doesn't work, very frustrated","Billing,Network,SIM"
+i need a refund for the extra charge & slow internet on my mobile & call drop issue since yesterday,"Billing,Data Speed,Call Drop"
+calls cut out every few minutes. also no signal in my area,"Call Drop,Network"
+"postpaid bill has errors, i'm fed up",Billing
+billing error on my statement,Billing
+"do something about it, EVERY CALL DROPS WITHIN SECONDS PLUS SIM NOT RECOGNIZED BY PHONE","Call Drop,SIM"
+Voice breaks during call,Call Drop
+"this is urgent, SIM SAYS NO SERVICE",SIM
+"pls fix it, Network Not Working At All & Can'T Download Anything, Speed Is 0 & My Sim Has Been Blocked","Network,Data Speed,SIM"
+got charged twice for the same thing,Billing
+"terrible service, Browsing Is Extremely Slow Plus My Phone Can'T Find Any Network","Data Speed,Network"
+coverage is terrible here. Also they took extra money from me,"Network,Billing"
+"Money Cut From My Account Wrongly, fix this asap",Billing
+"this is unacceptable, throttled my data for no reason",Data Speed
+"new sim not getting activated, please help me",SIM
+been without network for hours,Network
+"Can'T Stream Anything, Too Slow, Also Inserted The Sim But It Says Invalid, fix this asap","Data Speed,SIM"
+"incorrect bill charged, and also sim causing issues, i'm fed up","Billing,SIM"
+"pages won't load on mobile data, and also voice quality is terrible, this is urgent","Data Speed,Call Drop"
+"sim delay in network, been waiting for days",SIM
+Browsing Is Extremely Slow And Ported Sim Is Not Working,"Data Speed,SIM"
+"i'm fed up, the bills are incorrect, i overpaid",Billing
+"this is unacceptable, my internet is extremely slow",Data Speed
+"charges don't match what i used, and also there's an outage in my locality, pls help me","Billing,Network"
+data speed is terrible and i need a refund for the extra charge,"Data Speed,Billing"
+Charged Even After Cancellation,Billing
+"pls fix it, There'S An Outage In My Locality Plus Can'T Maintain Any Call For Long","Network,Call Drop"
+"CALLS GET CUT WHEN I MOVE, very frustrated",Call Drop
+videos are buffering non-stop,Data Speed
+network problem since 2 days,Network
+INTERNET SPEED IS VERY SLOW,Data Speed
+"been waiting for days, youtube keeps buffering",Data Speed
+"i have no service at all. also audio breaks during calls, do something about it","Network,Call Drop"
+"signal dropping to zero. Also data is not working at all, what kind of service is this","Network,Data Speed"
+"incoming calls dropping immediately. on top of that, youtube keeps buffering, please help me","Call Drop,Data Speed"
+"CALL QUALITY HAS DEGRADED BADLY. ADDITIONALLY, WHY IS THERE NO NETWORK TODAY","Call Drop,Network"
+"TOWER SEEMS TO BE DOWN, fix this asap",Network
+Can'T Hear The Other Person Clearly Plus Signal Dropping To Zero,"Call Drop,Network"
+"please help me, Voice Call Quality Is Very Bad. On Top Of That, Balance Deducted Without Any Reason","Call Drop,Billing"
+"really annoyed, sim says no service",SIM
+"need help, COVERAGE IS TERRIBLE HERE, AND ALSO OVERBILLED FOR DATA USAGE","Network,Billing"
+"very frustrated, charged even after cancellation and sim blocked unexpectedly and network outage since morning","Billing,SIM,Network"
+"i'm fed up, calls are getting cut frequently plus the bills are incorrect, i overpaid","Call Drop,Billing"
+"there's an outage in my locality, terrible service",Network
+browsing is extremely slow,Data Speed
+"Sim Is Giving Trouble, Also Mobile Network Is Not Available, Also My Calls Keep Failing","SIM,Network,Call Drop"
+"please resolve this, sim malfunction",SIM
+the bill amount is wrong and internet not working on my phone,"Billing,Data Speed"
+youtube keeps buffering. Also voice keeps breaking up on calls,"Data Speed,Call Drop"
+"terrible service, NO SIGNAL IN MY AREA, AND ALSO 5G SPEED IS WORSE THAN 3G","Network,Data Speed"
+No Bars On My Phone,Network
+"SIM not activated, really annoyed",SIM
+"Overbilled For Data Usage, i'm fed up",Billing
+"been waiting for days, refund not processed yet and internet keeps disconnecting","Billing,Data Speed"
+"SIM card not working, also Billing mismatch in invoice","SIM,Billing"
+"really annoyed, Voice Call Quality Is Very Bad",Call Drop
+"data speed has dropped drastically, this is unacceptable",Data Speed
+"please resolve this, HAVING SIM RELATED PROBLEMS",SIM
+slow internet on my mobile,Data Speed
+"browsing is extremely slow, very frustrated",Data Speed
+"Please Activate My Sim Card, And Also Calls Not Going Through Properly","SIM,Call Drop"
+"network outage since morning, this is urgent",Network
+"i need a refund for the extra charge, this is urgent",Billing
+"CAN'T EVEN OPEN WHATSAPP, DATA TOO SLOW, AND ALSO CAN'T ACTIVATE MY NEW SIM, please help me","Data Speed,SIM"
+"voice call quality is very bad, and also sim card not working","Call Drop,SIM"
+"fix this asap, internet barely works",Data Speed
+"Charges Don'T Match What I Used, please help me",Billing
+My Sim Card Is Not Working,SIM
+"terrible service, Voice breaks during call",Call Drop
+"double charged for the same service, sort this out",Billing
+"terrible service, my sim card is not working. On top of that, unexpected charges on my account","SIM,Billing"
+"what kind of service is this, Voice breaks during call plus ported sim is not working","Call Drop,SIM"
+unable to have a proper conversation,Call Drop
+"i'm fed up, balance deducted without any reason, and also facing sim issues since morning, and also apps not loading due to slow data","Billing,SIM,Data Speed"
+"my phone shows no bars plus sim activation is taking too long, fix this asap","Network,SIM"
+"sim delay in network, also unexpected charges on my account","SIM,Billing"
+"this is unacceptable, Call Quality Has Degraded Badly",Call Drop
+"please help me, Signal Dropping To Zero, Also Internet Keeps Disconnecting","Network,Data Speed"
+"i'm fed up, sim is showing not registered",SIM
+"DATA CONNECTION UNSTABLE, really annoyed",Data Speed
+"can't activate my new sim, i'm fed up",SIM
+"can't make or receive any calls, no network",Network
+Voice Keeps Breaking Up On Calls & Throttled My Data For No Reason & Sim Keeps Disconnecting From Network,"Call Drop,Data Speed,SIM"
+"this is urgent, billing error on my statement and no connectivity available","Billing,Network"
+youtube keeps buffering,Data Speed
+"terrible service, can't connect to the network",Network
+"can't download anything, speed is 0, also i paid extra, need money back, i'm fed up","Data Speed,Billing"
+Calls dropping frequently,Call Drop
+"VOICE KEEPS BREAKING UP ON CALLS AND BEEN WITHOUT NETWORK FOR HOURS AND MY INTERNET IS EXTREMELY SLOW, please resolve this","Call Drop,Network,Data Speed"
+"SIM CAUSING ISSUES, sort this out",SIM
+"sim not detecting in my phone, pls fix it",SIM
+sim card not working,SIM
+"sort this out, can't maintain any call for long, also sim card shows invalid","Call Drop,SIM"
+"Audio Breaks During Calls, pls fix it",Call Drop
+"sim activation is taking too long. Also internet not working on my phone. Also airtel network is down, this is unacceptable","SIM,Data Speed,Network"
+"please resolve this, tower seems to be down",Network
+"terrible service, Incorrect bill charged",Billing
+"please resolve this, postpaid bill has errors",Billing
+"do something about it, SIM CARD ISSUE AFTER PORTING",SIM
+"do something about it, voice keeps breaking up on calls. On top of that, can't connect to the network. On top of that, LTE speed is very poor","Call Drop,Network,Data Speed"
+SIM CARD SHOWS INVALID,SIM
+"pls fix it, Sim Card Error, Please Help",SIM
+"slow internet on my mobile, also signal dropping to zero, pls fix it","Data Speed,Network"
+"call quality has degraded badly. on top of that, i have no service at all. on top of that, videos are buffering non-stop, please help me","Call Drop,Network,Data Speed"
+"pls fix it, 4g not working properly. additionally, sim blocked unexpectedly","Data Speed,SIM"
+"please help me, facing sim issues since morning & mobile network is not available","SIM,Network"
+"my internet is extremely slow, also new sim not getting activated","Data Speed,SIM"
+EVERY CALL DROPS WITHIN SECONDS AND BEEN WITHOUT NETWORK FOR HOURS,"Call Drop,Network"
+"why is my sim card blocked, also voice keeps breaking up on calls","SIM,Call Drop"
+"Extra Amount Deducted, Also Speed Test Shows Very Low Speeds, Also Network Outage Since Morning","Billing,Data Speed,Network"
+Can'T Get Online At All,Network
+SIM CARD IS DAMAGED AND NOT READING,SIM
+"WRONG AMOUNT CHARGED TO MY ACCOUNT. ADDITIONALLY, DATA IS NOT WORKING AT ALL, very frustrated","Billing,Data Speed"
+Been Without Network For Hours,Network
+"please help me, No signal in my area",Network
+"can't complete a single call, please resolve this",Call Drop
+"this is urgent, phone hangs up by itself during calls, also charges don't match what i used","Call Drop,Billing"
+LTE speed is very poor,Data Speed
+"i paid extra, need money back, and also outgoing calls not connecting, and also having sim related problems","Billing,Call Drop,SIM"
+wrong amount charged to my account,Billing
+"SIM not activated and can't make or receive any calls, no network","SIM,Network"
+"very frustrated, can't download anything, speed is 0",Data Speed
+"sim card shows invalid, sort this out",SIM
+"CALL GETS DROPPED MID CONVERSATION. ADDITIONALLY, I PAID EXTRA, NEED MONEY BACK","Call Drop,Billing"
+i need a refund for the extra charge,Billing
+"esim activation failed, also no bars on my phone, please resolve this","SIM,Network"
+"zero signal strength at my location, fix this asap",Network
+"need help, voice quality is terrible",Call Drop
+"pls fix it, Extra Amount Deducted Plus Call Drop Issue Since Yesterday","Billing,Call Drop"
+voice call quality is very bad,Call Drop
+"pls help me, i was overcharged on my bill and phone hangs up by itself during calls","Billing,Call Drop"
+"please resolve this, DATA SPEED HAS DROPPED DRASTICALLY",Data Speed
+my bill is way too high this month and sim is inactive,"Billing,SIM"
+"sim not activated yet, i'm fed up",SIM
+"ported sim is not working. additionally, double charged for the same service","SIM,Billing"
+"connectivity issues since last night, also my data pack is active but no speed","Network,Data Speed"
+my sim has been blocked,SIM
+"this is urgent, Voice breaks during call",Call Drop
+my calls keep failing,Call Drop
+"pls fix it, charged even after cancellation. Also call gets dropped mid conversation. Also airtel network is down","Billing,Call Drop,Network"
+"this is unacceptable, facing sim issues since morning",SIM
+"need help, PAGES WON'T LOAD ON MOBILE DATA PLUS NETWORK PROBLEM SINCE 2 DAYS","Data Speed,Network"
+Network Not Working At All And Calls Cut Out Every Few Minutes And Charged Even After Cancellation,"Network,Call Drop,Billing"
+"can't stream anything, too slow",Data Speed
+"sim not recognized by phone plus can't download anything, speed is 0 plus i was overcharged on my bill, this is urgent","SIM,Data Speed,Billing"
+Billing Issue With My Prepaid Plan,Billing
+"sim not detecting in my phone, also data speed is terrible, very frustrated","SIM,Data Speed"
+"mobile data is crawling, fix this asap",Data Speed
+"terrible service, sim registration failed",SIM
+"SIM NOT WORKING PROPERLY AND MY CALLS KEEP FAILING, sort this out","SIM,Call Drop"
+"speed test shows very low speeds, also new sim not getting activated, this is urgent","Data Speed,SIM"
+"please help me, sim is giving trouble, and also balance deducted without any reason","SIM,Billing"
+"extra deduction from my balance, and also Voice breaks during call","Billing,Call Drop"
+"need help, postpaid bill has errors & can't even open whatsapp, data too slow","Billing,Data Speed"
+"very frustrated, data speed has dropped drastically, also new sim not getting activated","Data Speed,SIM"
+"please resolve this, mobile data is crawling",Data Speed
+"NOT GETTING ANY SIGNAL SINCE YESTERDAY, sort this out",Network
+"call disconnects after 2 minutes & my sim card is not working, i'm fed up","Call Drop,SIM"
+"really annoyed, voice quality is terrible, and also postpaid bill has errors","Call Drop,Billing"
+"please help me, airtel network is down. also can't hear the other person clearly","Network,Call Drop"
+please activate my sim card plus static noise during calls,"SIM,Call Drop"
+"this is urgent, charges don't match what i used",Billing
+"been waiting for days, calls get cut when i move",Call Drop
+my sim has been blocked,SIM
+"pls fix it, Throttled My Data For No Reason And My Phone Shows No Bars","Data Speed,Network"
+"data speed is terrible, and also got charged twice for the same thing","Data Speed,Billing"
+"payment was deducted but plan not activated, really annoyed",Billing
+"do something about it, billing mismatch in invoice. additionally, service outage in my region","Billing,Network"
+"pathetic data speeds, fix this asap",Data Speed
+"fix this asap, Billing mismatch in invoice plus data speed has dropped drastically","Billing,Data Speed"
+"sim causing network delay and getting only 2G speed on 4G plan, really annoyed","SIM,Data Speed"
+"this is urgent, voice call quality is very bad, and also airtel network is down","Call Drop,Network"
+OUTGOING CALLS NOT CONNECTING,Call Drop
+"SIM blocked unexpectedly, i'm fed up",SIM
+"been waiting for days, incoming calls dropping immediately",Call Drop
+"really annoyed, why was i charged more than usual, also internet keeps disconnecting, also there's an outage in my locality","Billing,Data Speed,Network"
+my call keeps getting disconnected,Call Drop
+"why is my sim card blocked. On top of that, Calls dropping frequently. On top of that, please refund the extra amount","SIM,Call Drop,Billing"
+"this is unacceptable, voice call quality is very bad",Call Drop
+why is my sim card blocked,SIM
+"what kind of service is this, my call keeps getting disconnected. additionally, data not working properly. additionally, zero signal strength at my location","Call Drop,Data Speed,Network"
+"fix this asap, MY SIM CARD IS NOT WORKING",SIM
+"i'm fed up, videos are buffering non-stop",Data Speed
+"can't get online at all. additionally, sim swap not completed, what kind of service is this","Network,SIM"
+"pls fix it, Sim Card Not Working",SIM
+5G speed is worse than 3G,Data Speed
+calls get cut when i move,Call Drop
+"Coverage Is Terrible Here, Also My Calls Keep Failing","Network,Call Drop"
+"payment was deducted but plan not activated & connectivity issues since last night, pls fix it","Billing,Network"
+"sort this out, inserted the sim but it says invalid, and also call drops every time i try to talk","SIM,Call Drop"
+"my call keeps getting disconnected, pls fix it",Call Drop
+voice breaks during call,Call Drop
+"been waiting for days, pathetic data speeds",Data Speed
+i was overcharged on my bill,Billing
+"Can'T Make Or Receive Any Calls, No Network",Network
+"DATA NOT WORKING PROPERLY, i'm fed up",Data Speed
+"i paid extra, need money back. On top of that, there is no network coverage here, do something about it","Billing,Network"
+"can't activate my new sim, sort this out",SIM
+network is completely dead,Network
+"SIM DELAY IN NETWORK, ALSO UNEXPECTED CHARGES ON MY ACCOUNT, this is unacceptable","SIM,Billing"
+"this is urgent, phone says no service",Network
+"sim says no service. on top of that, can't get online at all","SIM,Network"
+mobile data is crawling,Data Speed
+"please help me, unable to have a proper conversation",Call Drop
+"CAN'T STREAM ANYTHING, TOO SLOW AND NETWORK OUTAGE SINCE MORNING AND MY SIM STOPPED WORKING SUDDENLY","Data Speed,Network,SIM"
+"can't download anything, speed is 0 & calls are getting cut frequently","Data Speed,Call Drop"
+"THERE'S AN OUTAGE IN MY LOCALITY, ALSO THEY TOOK EXTRA MONEY FROM ME","Network,Billing"
+"POSTPAID BILL HAS ERRORS. ON TOP OF THAT, DATA IS NOT WORKING AT ALL","Billing,Data Speed"
+pages won't load on mobile data,Data Speed
+"fix this asap, sim card error, please help. Additionally, Network outage since morning. Additionally, the bills are incorrect, i overpaid","SIM,Network,Billing"
+"Network outage since morning, also youtube keeps buffering, also calls cut out every few minutes, terrible service","Network,Data Speed,Call Drop"
+"WEB PAGES TAKE FOREVER TO LOAD, ALSO CALL GETS DROPPED MID CONVERSATION","Data Speed,Call Drop"
+"do something about it, double charged for the same service & 4g not working properly","Billing,Data Speed"
+"FACING SIM ISSUES SINCE MORNING, what kind of service is this",SIM
+5g speed is worse than 3g,Data Speed
+"Incoming Calls Dropping Immediately, pls fix it",Call Drop
+"the bills are incorrect, i overpaid, pls fix it",Billing
+"browsing is extremely slow, fix this asap",Data Speed
+"Charged Even After Cancellation And Sim Activation Is Taking Too Long, please help me","Billing,SIM"
+"do something about it, call gets dropped mid conversation",Call Drop
+"i'm fed up, audio breaks during calls plus internet keeps disconnecting plus network problem since 2 days","Call Drop,Data Speed,Network"
+TOWER SEEMS TO BE DOWN,Network
+"terrible service, sim got deactivated automatically",SIM
+"SIM not activated. Additionally, network not working at all, need help","SIM,Network"
+my calls keep failing & not getting any signal since yesterday,"Call Drop,Network"
+"charged even after cancellation. on top of that, sim is inactive. on top of that, call quality has degraded badly, please resolve this","Billing,SIM,Call Drop"
+My Data Pack Is Active But No Speed,Data Speed
+"please resolve this, why was i charged more than usual",Billing
+"this is unacceptable, Sim Blocked Unexpectedly",SIM
+"my internet is extremely slow plus Voice breaks during call plus esim activation failed, sort this out","Data Speed,Call Drop,SIM"
+signal dropping to zero & ported sim is not working,"Network,SIM"
+UNEXPECTED CHARGES ON MY ACCOUNT. ALSO SIM IS SHOWING NOT REGISTERED. ALSO INTERNET KEEPS DISCONNECTING,"Billing,SIM,Data Speed"
+"been waiting for days, Pages Won'T Load On Mobile Data",Data Speed
+"outgoing calls not connecting. additionally, internet not working on my phone","Call Drop,Data Speed"
+charges don't match what i used plus call drops every time i try to talk,"Billing,Call Drop"
+"this is unacceptable, slow internet on my mobile plus Network outage since morning","Data Speed,Network"
+"my phone shows no bars. on top of that, every call drops within seconds","Network,Call Drop"
+"terrible service, CALLS DROPPING FREQUENTLY",Call Drop
+"sim card error, pls help, fix this asap",SIM
+"Can'T Even Open Whatsapp, Data Too Slow Plus Sim Card Issue After Porting","Data Speed,SIM"
+pathetic data speeds,Data Speed
+"pls fix it, internet barely works plus my call keeps getting disconnected","Data Speed,Call Drop"
+"having major call drop issues, and also signal dropping to zero","Call Drop,Network"
+"do something about it, can't stream anything, too slow",Data Speed
+"SIM NOT WORKING PROPERLY, need help",SIM
+"what kind of service is this, sim card issue after porting plus connectivity issues since last night","SIM,Network"
+"postpaid bill has errors and sim problem with connectivity, please help me","Billing,SIM"
+"Having Major Call Drop Issues, And Also Extra Amount Deducted","Call Drop,Billing"
+"please help me, network is completely dead",Network
+CAN'T ACTIVATE MY NEW SIM AND NETWORK OUTAGE SINCE MORNING AND CANNOT MAINTAIN CALL CONNECTION,"SIM,Network,Call Drop"
+"billing issue with my prepaid plan. additionally, call drops every time i try to talk","Billing,Call Drop"
+"they took extra money from me. on top of that, calls are getting cut frequently","Billing,Call Drop"
+not getting any signal since yesterday,Network
+"pls fix it, apps not loading due to slow data",Data Speed
+can't activate my new sim,SIM
+Pathetic Data Speeds,Data Speed
+got charged twice for the same thing,Billing
+"sort this out, can't connect to the network",Network
+AIRTEL NETWORK IS DOWN PLUS VOICE CALL QUALITY IS VERY BAD,"Network,Call Drop"
+4g not working properly,Data Speed
+can't hear the other person clearly,Call Drop
+data is nt working at all,Data Speed
+"sort this out, Sim Is Giving Trouble Plus Internet Speed Is Very Slow Plus Incorrect Bill Charged","SIM,Data Speed,Billing"
+sim card shows invalid & service outage in my region,"SIM,Network"
+unable to have a proper conversation,Call Drop
+"sort this out, Zero Signal Strength At My Location & Frequent Call Failures","Network,Call Drop"
+SIM CARD NOT WORKING,SIM
+"having major call drop issues, also sim nt activated yet, terrible service","Call Drop,SIM"
+"what kind of service is this, can't connect to the network",Network
+"terrible service, coverage is terrible here",Network
+"what kind of service is this, No signal in my area, also double charged for the same service","Network,Billing"
+network down in my area,Network
+call disconnects after 2 minutes,Call Drop
+"INCOMING CALLS DROPPING IMMEDIATELY. ALSO THEY TOOK EXTRA MONEY FROM ME, please resolve this","Call Drop,Billing"
+"No connectivity available and SIM not activated and billing error on my statement, do something about it","Network,SIM,Billing"
+call drops every time i try to talk,Call Drop
+"terrible service, Extra amount deducted",Billing
+"calls are getting cut frequently & there's an outage in my locality & youtube keeps buffering, sort this out","Call Drop,Network,Data Speed"
+"CAN'T STREAM ANYTHING, TOO SLOW, do something about it",Data Speed
+New Sim Not Getting Activated,SIM
+"CHARGED EVEN AFTER CANCELLATION PLUS CALL DROP ISSUE SINCE YESTERDAY, this is unacceptable","Billing,Call Drop"
+"my bill is way too high this month, been waiting for days",Billing
+"sort this out, Refund Not Processed Yet",Billing
+"Sim Problem With Connectivity. On Top Of That, I Need A Refund For The Extra Charge, fix this asap","SIM,Billing"
+"charged for a plan i didn't subscribe to, this is urgent",Billing
+"do something about it, overbilled for data usage",Billing
+tower seems to be down,Network
+"pls fix it, Double Charged For The Same Service. On Top Of That, Connectivity Issues Since Last Night. On Top Of That, Voice Quality Is Terrible","Billing,Network,Call Drop"
+internet barely works,Data Speed
+speed test shows very low speeds,Data Speed
+outgoing calls not connecting,Call Drop
+"sim is blocked for no reason. On top of that, Extra amount deducted, do something about it","SIM,Billing"
+"please resolve this, browsing is extremely slow",Data Speed
+"double charged for the same service. Additionally, Voice breaks during call, do something about it","Billing,Call Drop"
+"do something about it, zero signal strength at my location",Network
+apps not loading due to slow data,Data Speed
+"can't make or receive any calls, no network",Network
+"got charged twice for the same thing. additionally, service outage in my region","Billing,Network"
+"PORTED SIM IS NOT WORKING, what kind of service is this",SIM
+"fix this asap, my sim card is not working and no signal in my area and call drops every time i try to talk","SIM,Network,Call Drop"
+facing sim issues since morning. also call drops every time i try to talk,"SIM,Call Drop"
+"refund not processed yet & sim is giving trouble, please help me","Billing,SIM"
+"fix this asap, my data pack is active but no speed, also refund not processed yet","Data Speed,Billing"
+"Throttled My Data For No Reason, pls fix it",Data Speed
+"this is unacceptable, airtel network is down",Network
+"i'm fed up, sim malfunction and web pages take forever to load and zero signal strength at my location","SIM,Data Speed,Network"
+coverage is terrible here,Network
+"Got Charged Twice For The Same Thing, i'm fed up",Billing
+sim got deactivated automatically & No connectivity available,"SIM,Network"
+lte speed is very poor & sim malfunction & network outage since morning,"Data Speed,SIM,Network"
+"mobile network is nt available, sort this out",Network
+my sim has been blocked & Voice breaks during call,"SIM,Call Drop"
+"really annoyed, Network Is Completely Dead. On Top Of That, My Invoice Doesn'T Match My Usage","Network,Billing"
+"do something about it, UNEXPECTED CHARGES ON MY ACCOUNT",Billing
+cannot maintain call connection,Call Drop
+Network outage since morning & unable to have a proper conversation,"Network,Call Drop"
+"do something about it, My Sim Has Been Blocked",SIM
+"need help, mobile network is not available. Also need to replace my sim","Network,SIM"
+why is there no network today,Network
+"network prob since 2 days. also voice breaks during call, fix this asap","Network,Call Drop"
+"been waiting for days, PATHETIC DATA SPEEDS",Data Speed
+double charged for the same service and unable to have a proper conversation and pages won't load on mobile data,"Billing,Call Drop,Data Speed"
+"what kind of service is this, new sim not getting activated",SIM
+my data pack is active but no speed,Data Speed
+Lte Speed Is Very Poor,Data Speed
+calls are getting cut frequently,Call Drop
+"MY PHONE CAN'T FIND ANY NETWORK. ADDITIONALLY, DATA SPEED HAS DROPPED DRASTICALLY, what kind of service is this","Network,Data Speed"
+lte speed is very poor,Data Speed
+Incorrect bill charged,Billing
+facing sim issues since morning,SIM
+"very frustrated, CANNOT MAINTAIN CALL CONNECTION, AND ALSO CAN'T MAKE OR RECEIVE ANY CALLS, NO NETWORK, AND ALSO DOUBLE CHARGED FOR THE SAME SERVICE","Call Drop,Network,Billing"
+internet barely works,Data Speed
+"every call drops within seconds, also can't download anything, speed is 0","Call Drop,Data Speed"
+"sim card is damaged and not reading, what kind of service is this",SIM
+"pls fix it, billing error on my statement, and also can't activate my new SIM","Billing,SIM"
+"this is unacceptable, Cannot maintain call connection. On top of that, data is not working at all","Call Drop,Data Speed"
+"My Phone Shows No Bars, pls fix it",Network
+there is no network coverage here,Network
+"fix this asap, phone says no service",Network
+no bars on my phone,Network
+mobile network is not available plus payment was deducted but plan not activated,"Network,Billing"
+"why is there no network today. Additionally, wrong amount charged to my account","Network,Billing"
+"internet keeps disconnecting. Also network is completely dead. Also please refund the extra amount, terrible service","Data Speed,Network,Billing"
+"sim malfunction. additionally, can't make or receive any calls, no network","SIM,Network"
+calls get cut when i move,Call Drop
+"can't connect to the network & voice quality is terrible & got charged twice for the same thing, need help","Network,Call Drop,Billing"
+"voice quality is terrible, been waiting for days",Call Drop
+"really annoyed, overpaid on my last bill please refund",Billing
+"been waiting for days, been without network for hours",Network
+sim not working properly,SIM
+"there is no network coverage here, do something about it",Network
+I WAS OVERCHARGED ON MY BILL & OUTGOING CALLS NOT CONNECTING,"Billing,Call Drop"
+"please resolve this, voice quality is terrible, also inserted the sim but it says invalid","Call Drop,SIM"
+"Sim Card Shows Invalid, sort this out",SIM
+"really annoyed, coverage is terrible here",Network
+"very frustrated, network is completely dead",Network
+No Connectivity Available. Also Call Quality Has Degraded Badly. Also Sim Card Is Damaged And Not Reading,"Network,Call Drop,SIM"
+sim is blocked for no reason,SIM
+My Calls Keep Failing,Call Drop
+the call just died in the middle & been without network for hours,"Call Drop,Network"
+"NETWORK PROBLEM SINCE 2 DAYS, very frustrated",Network
+"Wrong Amount Charged To My Account. Also There Is No Network Coverage Here, really annoyed","Billing,Network"
+"this is urgent, can't stream anything, too slow",Data Speed
+"sort this out, ported sim is not working",SIM
+network not working at all,Network
+"please help me, new sim not getting activated",SIM
+"sim not activated yet. On top of that, web pages take forever to load","SIM,Data Speed"
+Sim Keeps Disconnecting From Network,SIM
+"please help me, browsing is extremely slow",Data Speed
+"Pages Won'T Load On Mobile Data, very frustrated",Data Speed
+"sim card is damaged and not reading, this is urgent",SIM
+"speed test shows very low speeds, very frustrated",Data Speed
+"really annoyed, overpaid on my last bill please refund. on top of that, call gets dropped mid conversation","Billing,Call Drop"
+sim causing network delay and call drops every time i try to talk,"SIM,Call Drop"
+"fix this asap, my sim stopped working suddenly",SIM
+"this is urgent, Network Outage Since Morning, Also I Need A Refund For The Extra Charge","Network,Billing"
+SIM CARD NOT WORKING,SIM
+overpaid on my last bill please refund,Billing
+calls are getting cut frequently & browsing is extremely slow,"Call Drop,Data Speed"
+"this is unacceptable, double charged for the same service",Billing
+"this is unacceptable, sim activation is taking too long",SIM
+"pls fix it, Facing Sim Issues Since Morning",SIM
+"this is unacceptable, Sim Blocked Unexpectedly. Also Phone Says No Service","SIM,Network"
+can't hear the other person clearly,Call Drop
+throttled my data for no reason,Data Speed
+sim keeps disconnecting from network. Also please refund the extra amount,"SIM,Billing"
+"sim is showing nt registered & audio breaks during calls & i have no service at all, this is urgent","SIM,Call Drop,Network"
+"need help, voice call quality is very bad and charged even after cancellation","Call Drop,Billing"
+sim swap not completed,SIM
+"No connectivity available, what kind of service is this",Network
+I WAS OVERCHARGED ON MY BILL,Billing
+BILLING ISSUE WITH MY PREPAID PLAN & OUTGOING CALLS NOT CONNECTING,"Billing,Call Drop"
+esim activation failed,SIM
+"Sim Problem With Connectivity, been waiting for days",SIM
+"what kind of service is this, call drop issue since yesterday, also my phone shows no bars","Call Drop,Network"
+"really annoyed, sim registration failed",SIM
+"PAYMENT WAS DEDUCTED BUT PLAN NOT ACTIVATED, sort this out",Billing
+"been waiting for days, my call keeps getting disconnected",Call Drop
+"sort this out, CONNECTIVITY ISSUES SINCE LAST NIGHT. ADDITIONALLY, BILLING MISMATCH IN INVOICE","Network,Billing"
+"my invoice doesn't match my usage plus my phone shows no bars, this is urgent","Billing,Network"
+"call quality has degraded badly. Additionally, can't make or receive any calls, no network. Additionally, money cut from my account wrongly, very frustrated","Call Drop,Network,Billing"
+"i'm fed up, sim prob with connectivity. Also Incorrect bill charged","SIM,Billing"
+HAVING SIM RELATED PROBLEMS,SIM
+"can't make or receive any calls, no network, very frustrated",Network
+"i'm fed up, pathetic data speeds. on top of that, calls are getting cut frequently. on top of that, sim blocked unexpectedly","Data Speed,Call Drop,SIM"
+"can't hear the other person clearly, been waiting for days",Call Drop
+"been waiting for days, sim says no service. on top of that, my phone can't find any network","SIM,Network"
+"they took extra money from me, terrible service",Billing
+can't complete a single call,Call Drop
+"Audio Breaks During Calls, this is unacceptable",Call Drop
+"need help, calls cut out every few minutes and speed test shows very low speeds","Call Drop,Data Speed"
+"connectivity issues since last night. on top of that, lte speed is very poor, please resolve this","Network,Data Speed"
+"browsing is extremely slow, do something about it",Data Speed
+"really annoyed, sim is inactive",SIM
+"Double Charged For The Same Service, do something about it",Billing
+DATA CONNECTION DROPS EVERY FEW MINUTES & REFUND NOT PROCESSED YET,"Data Speed,Billing"
+"can't complete a single call, pls fix it",Call Drop
+"can't even open whatsapp, data too slow, this is urgent",Data Speed
+"INTERNET SPEED IS VERY SLOW, really annoyed",Data Speed
+service outage in my region,Network
+"this is unacceptable, tower seems to be down",Network
+"need help, throttled my data for no reason. also charges don't match what i used. also completely offline, no network","Data Speed,Billing,Network"
+"I PAID EXTRA, NEED MONEY BACK",Billing
+"please resolve this, network not working at all. On top of that, mobile data is crawling","Network,Data Speed"
+"please resolve this, not getting any signal since yesterday. on top of that, internet barely works","Network,Data Speed"
+"really annoyed, browsing is extremely slow. on top of that, calls not going through properly","Data Speed,Call Drop"
+no signal in my area,Network
+calls dropping frequently plus no signal in my area plus sim not activated,"Call Drop,Network,SIM"
+"network outage since morning. on top of that, static noise during calls","Network,Call Drop"
+"pls resolve this, CALL QUALITY HAS DEGRADED BADLY. ALSO PLEASE ACTIVATE MY SIM CARD. ALSO MY BILL IS WAY TOO HIGH THIS MONTH","Call Drop,SIM,Billing"
+sim activation is taking too long. Also internet not working on my phone. Also having major call drop issues,"SIM,Data Speed,Call Drop"
+"i'm fed up, my internet is extremely slow",Data Speed
+"CHARGED EVEN AFTER CANCELLATION, pls fix it",Billing
+"really annoyed, no signal in my area, also wrong amount charged to my account","Network,Billing"
+sim causing issues,SIM
+"pls fix it, completely offline, no network",Network
+STATIC NOISE DURING CALLS,Call Drop
+can't connect to the network & billing issue with my prepaid plan,"Network,Billing"
+"please resolve this, 4g not working properly",Data Speed
+TOWER SEEMS TO BE DOWN,Network
+can't activate my new sim,SIM
+incoming calls dropping immediately,Call Drop
+pls refund the extra amount,Billing
+"service outage in my region, also i paid extra, need money back, also sim is blocked for no reason, very frustrated","Network,Billing,SIM"
+"need help, got charged twice for the same thing",Billing
+"sim is showing not registered, also the bill amount is wrong","SIM,Billing"
+connectivity issues since last night,Network
+"fix this asap, SIM NOT DETECTING IN MY PHONE AND CAN'T GET ONLINE AT ALL","SIM,Network"
+"i'm fed up, my call keeps getting disconnected",Call Drop
+"Sim Is Inactive, please resolve this",SIM
+"static noise during calls, terrible service",Call Drop
+"this is urgent, Data Speed Is Terrible. Also The Bills Are Incorrect, I Overpaid. Also Tower Seems To Be Down","Data Speed,Billing,Network"
+"call quality has degraded badly. additionally, charged even after cancellation","Call Drop,Billing"
+"do something about it, voice call quality is very bad, and also sim blocked unexpectedly","Call Drop,SIM"
+"incorrect bill charged, terrible service",Billing
+"browsing is extremely slow, and also connectivity issues since last night","Data Speed,Network"
+Internet Speed Is Very Slow Plus Can'T Connect To The Network,"Data Speed,Network"
+"getting only 2G speed on 4G plan. On top of that, every call drops within seconds, been waiting for days","Data Speed,Call Drop"
+every call drops within seconds,Call Drop
+"need help, charged for a plan i didn't subscribe to. Additionally, mobile data is crawling","Billing,Data Speed"
+my phone shows no bars,Network
+overpaid on my last bill please refund and videos are buffering non-stop and unable to have a proper conversation,"Billing,Data Speed,Call Drop"
+"this is urgent, calls not going through properly",Call Drop
+"what kind of service is this, got charged twice for the same thing and can't make or receive any calls, no network","Billing,Network"
+Postpaid Bill Has Errors,Billing
+there's an outage in my locality. also sim problem with connectivity,"Network,SIM"
+"CAN'T HEAR THE OTHER PERSON CLEARLY, ALSO PHONE SAYS NO SERVICE, please help me","Call Drop,Network"
+"please help me, youtube keeps buffering",Data Speed
+network problem since 2 days,Network
+"double charged for the same service. Also getting only 2G speed on 4G plan, i'm fed up","Billing,Data Speed"
+"please help me, VIDEOS ARE BUFFERING NON-STOP",Data Speed
+"voice breaks during call, pls fix it",Call Drop
+zero signal strength at my location,Network
+"sort this out, unexpected charges on my acc. on top of that, nt getting any signal since yesterday","Billing,Network"
+"AIRTEL NETWORK IS DOWN, AND ALSO PORTED SIM IS NOT WORKING, AND ALSO MONEY CUT FROM MY ACCOUNT WRONGLY, terrible service","Network,SIM,Billing"
+not getting any signal since yesterday. Also web pages take forever to load,"Network,Data Speed"
+I WAS OVERCHARGED ON MY BILL,Billing
+data not working properly,Data Speed
+"very frustrated, Mobile Data Is Crawling",Data Speed
+"my bill is way too high this month, and also network keeps disconnecting, and also 4g not working properly, do something about it","Billing,Network,Data Speed"
+OVERPAID ON MY LAST BILL PLEASE REFUND,Billing
+"charged for a plan i didn't subscribe to, and also sim causing issues","Billing,SIM"
+"Sim Got Deactivated Automatically, And Also Zero Signal Strength At My Location","SIM,Network"
+"do something about it, can't get online at all. also internet barely works","Network,Data Speed"
+"the bills are incorrect, i overpaid",Billing
+charged for a plan i didn't subscribe to,Billing
+"very frustrated, EVERY CALL DROPS WITHIN SECONDS & AIRTEL NETWORK IS DOWN","Call Drop,Network"
+"i'm fed up, voice call quality is very bad",Call Drop
+The Call Just Died In The Middle,Call Drop
+"terrible service, can't maintain any call for long. additionally, sim card error, please help","Call Drop,SIM"
+MY SIM HAS BEEN BLOCKED,SIM
+"what kind of service is this, can't download anything, speed is 0",Data Speed
+"service outage in my region. On top of that, balance deducted without any reason","Network,Billing"
+"network is completely dead & double charged for the same service, i'm fed up","Network,Billing"
+"please activate my sim card, very frustrated",SIM
+"having sim related problems, this is unacceptable",SIM
+"No signal in my area, sort this out",Network
+frequent call failures,Call Drop
+"sim card error, please help",SIM
+"please help me, can't download anything, speed is 0",Data Speed
+"terrible service, SIM CARD SHOWS INVALID",SIM
+"this is urgent, CALLS GET CUT WHEN I MOVE",Call Drop
+"Incorrect Bill Charged, need help",Billing
+"do something about it, sim swap not completed",SIM
+"My Phone Shows No Bars, And Also Phone Hangs Up By Itself During Calls","Network,Call Drop"
+data speed has dropped drastically and no connectivity available,"Data Speed,Network"
+"very frustrated, SIM not activated and my internet is extremely slow","SIM,Data Speed"
+not getting any signal since yesterday and apps not loading due to slow data,"Network,Data Speed"
+charged for a plan i didn't subscribe to & need to replace my sim,"Billing,SIM"
+"really annoyed, can't get online at all",Network
+EXTRA DEDUCTION FROM MY BALANCE. ALSO MY CALLS KEEP FAILING,"Billing,Call Drop"
+Been Without Network For Hours,Network
+phone says no service,Network
+"terrible service, my calls keep failing. Also data speed has dropped drastically","Call Drop,Data Speed"
+"throttled my data for no reason plus SIM blocked unexpectedly, sort this out","Data Speed,SIM"
+"Can'T Maintain Any Call For Long. Additionally, Sim Is Inactive","Call Drop,SIM"
+"Overpaid On My Last Bill Please Refund, please resolve this",Billing
+web pages take forever to load & unable to have a proper conversation,"Data Speed,Call Drop"
+"internet keeps disconnecting & voice call quality is very bad, fix this asap","Data Speed,Call Drop"
+"this is urgent, Connectivity Issues Since Last Night. On Top Of That, 4G Not Working Properly","Network,Data Speed"
+"my invoice doesn't match my usage, been waiting for days",Billing
+"THROTTLED MY DATA FOR NO REASON. ADDITIONALLY, WHY IS THERE NO NETWORK TODAY. ADDITIONALLY, CAN'T HEAR THE OTHER PERSON CLEARLY","Data Speed,Network,Call Drop"
+"this is urgent, There'S An Outage In My Locality",Network
+my invoice doesn't match my usage,Billing
+calls not going through properly & balance deducted without any reason,"Call Drop,Billing"
+they took extra money from me,Billing
+"what kind of service is this, WHY WAS I CHARGED MORE THAN USUAL. ADDITIONALLY, NETWORK PROBLEM SINCE 2 DAYS","Billing,Network"
+"TOWER SEEMS TO BE DOWN, been waiting for days",Network
+"Why Is There No Network Today, been waiting for days",Network
+"ported sim is not working, please resolve this",SIM
+calls are getting cut frequently. Also sim causing network delay,"Call Drop,SIM"
+"balance deducted without any reason, please resolve this",Billing
+pages won't load on mobile data,Data Speed
+"getting only 2g speed on 4g plan, pls fix it",Data Speed
+"calls dropping frequently, also can't activate my new sim, also i need a refund for the extra charge, sort this out","Call Drop,SIM,Billing"
+"I NEED A REFUND FOR THE EXTRA CHARGE. ADDITIONALLY, FREQUENT CALL FAILURES. ADDITIONALLY, INTERNET BARELY WORKS, pls fix it","Billing,Call Drop,Data Speed"
+the sim i received doesn't work,SIM
+balance deducted without any reason & sim swap not completed,"Billing,SIM"
+"been waiting for days, overpaid on my last bill please refund and sim says no service","Billing,SIM"
+"phone says no service, please help me",Network
+"Incorrect bill charged plus sim card shows invalid, fix this asap","Billing,SIM"
+CALL DROP ISSUE SINCE YESTERDAY & THERE'S AN OUTAGE IN MY LOCALITY,"Call Drop,Network"
+Can'T Hear The Other Person Clearly,Call Drop
+"having major call drop issues, i'm fed up",Call Drop
+Airtel Network Is Down Plus Sim Not Recognized By Phone,"Network,SIM"
+postpaid bill has errors,Billing
+they took extra money from me. also calls are getting cut frequently. also sim is giving trouble,"Billing,Call Drop,SIM"
+"SIM NOT ACTIVATED AND COVERAGE IS TERRIBLE HERE, sort this out","SIM,Network"
+"Completely Offline, No Network, terrible service",Network
+"need help, THE CALL JUST DIED IN THE MIDDLE",Call Drop
+voice breaks during call,Call Drop
+"pls fix it, pages won't load on mobile data & outgoing calls not connecting","Data Speed,Call Drop"
+"Cannot Maintain Call Connection And Sim Not Working Properly, sort this out","Call Drop,SIM"
+Internet Not Working On My Phone,Data Speed
+why was i charged more than usual,Billing
+"been waiting for days, audio breaks during calls",Call Drop
+"call gets dropped mid conversation. Additionally, can't activate my new SIM. Additionally, no bars on my phone","Call Drop,SIM,Network"
+"very frustrated, NETWORK PROBLEM SINCE 2 DAYS. ALSO VIDEOS ARE BUFFERING NON-STOP. ALSO SIM NOT DETECTING IN MY PHONE","Network,Data Speed,SIM"
+why was i charged more than usual,Billing
+"speed test shows very low speeds, and also tower seems to be down, need help","Data Speed,Network"
+"need help, WRONG AMOUNT CHARGED TO MY ACCOUNT",Billing
+"BILLING ISSUE WITH MY PREPAID PLAN AND DATA IS NOT WORKING AT ALL, really annoyed","Billing,Data Speed"
+"call quality has degraded badly and can't download anything, speed is 0","Call Drop,Data Speed"
+"internet barely works. on top of that, facing sim issues since morning","Data Speed,SIM"
+"can't make or receive any calls, no network. Also sim is showing not registered","Network,SIM"
+"new sim not getting activated, this is urgent",SIM
+"static noise during calls and sim card error, please help","Call Drop,SIM"
+"CALLS CUT OUT EVERY FEW MINUTES, pls fix it",Call Drop
+my internet is extremely slow,Data Speed
+"do something about it, Sim Card Not Working & Billing Mismatch In Invoice & Lte Speed Is Very Poor","SIM,Billing,Data Speed"
+"Cannt maintain call connection, do something about it",Call Drop
+not getting any signal since yesterday,Network
+"need help, CHARGES DON'T MATCH WHAT I USED",Billing
+"i'm fed up, audio breaks during calls & data conn unstable","Call Drop,Data Speed"
+"THE BILL AMOUNT IS WRONG, this is urgent",Billing
+"sort this out, 5g speed is worse than 3g",Data Speed
+"Network outage since morning, terrible service",Network
+"this is unacceptable, throttled my data for no reason. additionally, the call just died in the middle","Data Speed,Call Drop"
+"terrible service, data is not working at all plus they took extra money from me","Data Speed,Billing"
+my phone can't find any network and charged even after cancellation,"Network,Billing"
+"postpaid bill has errors, please resolve this",Billing
+Cannot maintain call conn,Call Drop
+"5G SPEED IS WORSE THAN 3G. ON TOP OF THAT, THE CALL JUST DIED IN THE MIDDLE","Data Speed,Call Drop"
+"i'm fed up, i have no service at all. also sim problem with connectivity","Network,SIM"
+"i'm fed up, SIM ACTIVATION IS TAKING TOO LONG & VOICE QUALITY IS TERRIBLE & MONEY CUT FROM MY ACCOUNT WRONGLY","SIM,Call Drop,Billing"
+outgoing calls not connecting,Call Drop
+"no bars on my phone plus lte speed is very poor, this is urgent","Network,Data Speed"
+"my phone can't find any network. also call quality has degraded badly, what kind of service is this","Network,Call Drop"
+"can't make or receive any calls, no network",Network
+"what kind of service is this, money cut from my account wrongly",Billing
+4G Not Working Properly,Data Speed
+"phone hangs up by itself during calls and browsing is extremely slow and overpaid on my last bill please refund, really annoyed","Call Drop,Data Speed,Billing"
+"please help me, CAN'T GET ONLINE AT ALL. ON TOP OF THAT, MY CALL KEEPS GETTING DISCONNECTED","Network,Call Drop"
+INTERNET BARELY WORKS,Data Speed
+slow internet on my mobile,Data Speed
+"my call keeps getting disconnected, please resolve this",Call Drop
+charged for a plan i didn't subscribe to,Billing
+"can't stream anything, too slow, really annoyed",Data Speed
+"terrible service, MY DATA PACK IS ACTIVE BUT NO SPEED",Data Speed
+"i paid extra, need money back, please help me",Billing
+"this is urgent, youtube keeps buffering",Data Speed
+"refund not processed yet & data is not working at all, please resolve this","Billing,Data Speed"
+"INTERNET SPEED IS VERY SLOW. ALSO GOT CHARGED TWICE FOR THE SAME THING, this is urgent","Data Speed,Billing"
+"fix this asap, audio breaks during calls and sim not working properly and extra deduction from my balance","Call Drop,SIM,Billing"
+"CAN'T DOWNLOAD ANYTHING, SPEED IS 0",Data Speed
+there's an outage in my locality,Network
+Sim Causing Network Delay,SIM
+"Call Disconnects After 2 Minutes, fix this asap",Call Drop
+"this is unacceptable, I Paid Extra, Need Money Back",Billing
+"i'm fed up, completely offline, no network",Network
+"the call just died in the middle, sort this out",Call Drop
+"been without network for hours. Also new sim not getting activated. Also call drops every time i try to talk, been waiting for days","Network,SIM,Call Drop"
+"been waiting for days, can't stream anything, too slow",Data Speed
+"My Bill Is Way Too High This Month, this is unacceptable",Billing
+"voice keeps breaking up on calls, very frustrated",Call Drop
+"Internet Keeps Disconnecting, this is urgent",Data Speed
+"wrong amount charged to my account, i'm fed up",Billing
+outgoing calls not connecting. also speed test shows very low speeds,"Call Drop,Data Speed"
+"network down in my area, please resolve this",Network
+sim card shows invalid,SIM
+"VOICE CALL QUALITY IS VERY BAD. ALSO CAN'T GET ONLINE AT ALL, this is unacceptable","Call Drop,Network"
+"POSTPAID BILL HAS ERRORS, ALSO STATIC NOISE DURING CALLS, ALSO GETTING ONLY 2G SPEED ON 4G PLAN, please resolve this","Billing,Call Drop,Data Speed"
+"do something about it, can't hear the other person clearly",Call Drop
+"need help, Data Is Not Working At All. On Top Of That, Sim Causing Network Delay. On Top Of That, Can'T Maintain Any Call For Long","Data Speed,SIM,Call Drop"
+"GOT CHARGED TWICE FOR THE SAME THING, fix this asap",Billing
+"very frustrated, SIM SAYS NO SERVICE",SIM
+having major call drop issues,Call Drop
+my internet is extremely slow plus ported sim is not working,"Data Speed,SIM"
+"can't connect to the network, also my call keeps getting disconnected, i'm fed up","Network,Call Drop"
+"internet not working on my phone, pls fix it",Data Speed
+having major call drop issues,Call Drop
+"please resolve this, Data Not Working Properly",Data Speed
+PHONE HANGS UP BY ITSELF DURING CALLS,Call Drop
+"calls cut out every few minutes, sort this out",Call Drop
+having major call drop issues,Call Drop
+sim is inactive,SIM
+my phone shows no bars,Network
+"No signal in my area plus sim activation is taking too long, do something about it","Network,SIM"
+been without network for hours,Network
+"Incorrect bill charged. On top of that, internet keeps disconnecting. On top of that, static noise during calls","Billing,Data Speed,Call Drop"
+"really annoyed, my sim stopped working suddenly. additionally, my data pack is active but no speed","SIM,Data Speed"
+"pls fix it, zero signal strength at my location. on top of that, postpaid bill has errors","Network,Billing"
+"do something about it, data not working properly. On top of that, please activate my sim card","Data Speed,SIM"
+service outage in my region,Network
+"CAN'T MAKE OR RECEIVE ANY CALLS, NO NETWORK. ON TOP OF THAT, POSTPAID BILL HAS ERRORS","Network,Billing"
+"this is urgent, i need a refund for the extra charge",Billing
+"sim blocked unexpectedly, and also can't maintain any call for long","SIM,Call Drop"
+"getting only 2g speed on 4g plan, fix this asap",Data Speed
+sim causing network delay,SIM
+"what kind of service is this, pages won't load on mobile data",Data Speed
+"signal dropping to zero, fix this asap",Network
+why is there no network today,Network
+mobile network is not available and sim swap not completed,"Network,SIM"
+getting only 2g speed on 4g plan and sim card issue after porting and having major call drop issues,"Data Speed,SIM,Call Drop"
+"overbilled for data usage, do something about it",Billing
+incoming calls dropping immediately,Call Drop
+my phone can't find any network,Network
+"sim causing issues, i'm fed up",SIM
+"SIM CARD SHOWS INVALID, this is urgent",SIM
+"I NEED A REFUND FOR THE EXTRA CHARGE, very frustrated",Billing
+"been waiting for days, can't activate my new sim",SIM
+they took extra money from me and sim not working properly and 4G not working properly,"Billing,SIM,Data Speed"
+"lte speed is very poor. on top of that, frequent call failures, terrible service","Data Speed,Call Drop"
+"really annoyed, can't get online at all",Network
+"mobile network is not available, this is urgent",Network
+"this is unacceptable, sim not activated & network not working at all","SIM,Network"
+"speed test shows very low speeds, been waiting for days",Data Speed
+call drops every time i try to talk and videos are buffering non-stop,"Call Drop,Data Speed"
+"very frustrated, my sim stopped working suddenly",SIM
+"sim card error, please help, and also the call just died in the middle, and also the bills are incorrect, i overpaid, what kind of service is this","SIM,Call Drop,Billing"
+CAN'T COMPLETE A SINGLE CALL,Call Drop
+"really annoyed, no connectivity available",Network
+"no bars on my phone, fix this asap",Network
+"fix this asap, sim swap not completed",SIM
+"payment was deducted but plan not activated, very frustrated",Billing
+"connectivity issues since last night. on top of that, internet speed is very slow, please help me","Network,Data Speed"
+"i'm fed up, signal dropping to zero, and also overbilled for data usage, and also youtube keeps buffering","Network,Billing,Data Speed"
+"ported sim is not working plus internet speed is very slow, fix this asap","SIM,Data Speed"
+"fix this asap, Service Outage In My Region",Network
+"inserted the sim but it says invalid, fix this asap",SIM
+"money cut from my account wrongly. also voice call quality is very bad, need help","Billing,Call Drop"
+please refund the extra amount plus i have no service at all,"Billing,Network"
+"can't connect to the network, also sim swap not completed","Network,SIM"
+"the bill amount is wrong, need help",Billing
+"terrible service, incoming calls dropping immediately",Call Drop
+"pls fix it, my invoice doesn't match my usage",Billing
+"please resolve this, overpaid on my last bill please refund",Billing
+"Incorrect Bill Charged, i'm fed up",Billing
+"sim not detecting in my phone. Also tower seems to be down, fix this asap","SIM,Network"
+"can't download anything, speed is 0, what kind of service is this",Data Speed
+"my phone can't find any network, please resolve this",Network
+Mobile Data Is Crawling,Data Speed
+"SIM IS INACTIVE, ALSO CHARGES DON'T MATCH WHAT I USED, ALSO TOWER SEEMS TO BE DOWN","SIM,Billing,Network"
+"my phone can't find any network. on top of that, sim swap not completed, this is urgent","Network,SIM"
+"sim blocked unexpectedly plus can't make or receive any calls, no network","SIM,Network"
+"web pages take forever to load, very frustrated",Data Speed
+"pls fix it, my sim has been blocked",SIM
+"sort this out, ported sim is not working",SIM
+"very frustrated, call gets dropped mid conversation",Call Drop
+"Having Major Call Drop Issues. On Top Of That, Overpaid On My Last Bill Please Refund","Call Drop,Billing"
+"DATA SPEED HAS DROPPED DRASTICALLY, sort this out",Data Speed
+"need help, refund not processed yet. additionally, can't download anything, speed is 0","Billing,Data Speed"
+"my data pack is active but no speed and completely offline, no network and unexpected charges on my acc","Data Speed,Network,Billing"
+MY INTERNET IS EXTREMELY SLOW,Data Speed
+"my phone can't find any network, sort this out",Network
+"the sim i received doesn't work, pls fix it",SIM
+"No Bars On My Phone And The Call Just Died In The Middle, do something about it","Network,Call Drop"
+"Billing mismatch in invoice. Also can't even open whatsapp, data too slow","Billing,Data Speed"
+"what kind of service is this, overbilled for data usage. On top of that, sim causing network delay","Billing,SIM"
+"MY CALLS KEEP FAILING. ADDITIONALLY, MONEY CUT FROM MY ACCOUNT WRONGLY","Call Drop,Billing"
+LTE speed is very poor & call drops every time i try to talk,"Data Speed,Call Drop"
+my phone shows no bars,Network
+"need help, MY BILL IS WAY TOO HIGH THIS MONTH",Billing
+sim causing issues,SIM
+"I Paid Extra, Need Money Back. On Top Of That, Network Not Working At All, terrible service","Billing,Network"
+"what kind of service is this, sim says no service",SIM
+"please help me, tower seems to be down and speed test shows very low speeds","Network,Data Speed"
+"what kind of service is this, sim card issue after porting, and also frequent call failures","SIM,Call Drop"
+"sim problem with connectivity, been waiting for days",SIM
+"really annoyed, network problem since 2 days plus i was overcharged on my bill","Network,Billing"
+"browsing is extremely slow, and also my calls keep failing","Data Speed,Call Drop"
+getting only 2G speed on 4G plan and charged for a plan i didn't subscribe to,"Data Speed,Billing"
+4g not working properly,Data Speed
+"call drop issue since yesterday and my data pack is active but no speed, this is unacceptable","Call Drop,Data Speed"
+"i'm fed up, internet barely works & every call drops within seconds","Data Speed,Call Drop"
+calls get cut when i move and service outage in my region,"Call Drop,Network"
+"sim malfunction, and also 5G speed is worse than 3G, and also charged even after cancellation","SIM,Data Speed,Billing"
+"Internet Keeps Disconnecting. Additionally, Calls Dropping Frequently","Data Speed,Call Drop"
+"having sim related probs, also network down in my area, i'm fed up","SIM,Network"
+"SIM SAYS NO SERVICE, ALSO WEB PAGES TAKE FOREVER TO LOAD, ALSO INCOMING CALLS DROPPING IMMEDIATELY, pls fix it","SIM,Data Speed,Call Drop"
+sim is blocked for no reason,SIM
+"SIM BLOCKED UNEXPECTEDLY, terrible service",SIM
+throttled my data for no reason,Data Speed
+calls are getting cut frequently,Call Drop
+"call disconnects after 2 minutes. Additionally, why is my sim card blocked, what kind of service is this","Call Drop,SIM"
+"MY INTERNET IS EXTREMELY SLOW, sort this out",Data Speed
+"sim says no service. additionally, slow internet on my mobile, been waiting for days","SIM,Data Speed"
+No signal in my area & sim causing issues,"Network,SIM"
+"sim not working properly, do something about it",SIM
+"Phone Says No Service. Additionally, Audio Breaks During Calls, sort this out","Network,Call Drop"
+"do something about it, pages won't load on mobile data",Data Speed
+"service outage in my region & overbilled for data usage, pls fix it","Network,Billing"
+"do something about it, sim blocked unexpectedly",SIM
+voice quality is terrible,Call Drop
+"extra deduction from my balance, pls fix it",Billing
+having major call drop issues and mobile network is not available,"Call Drop,Network"
+"need help, my data pack is active but no speed. Also can't get online at all","Data Speed,Network"
+"Billing Error On My Statement, do something about it",Billing
+MY CALLS KEEP FAILING,Call Drop
+"this is unacceptable, internet not working on my phone",Data Speed
+My Sim Stopped Working Suddenly And Billing Mismatch In Invoice,"SIM,Billing"
+"airtel network is down, terrible service",Network
+"SIM BLOCKED UNEXPECTEDLY, this is urgent",SIM
+"my sim card is not working plus billing issue with my prepaid plan, please resolve this","SIM,Billing"
+"do something about it, Please Refund The Extra Amount & Can'T Maintain Any Call For Long & Speed Test Shows Very Low Speeds","Billing,Call Drop,Data Speed"
+inserted the sim but it says invalid,SIM
+"terrible service, no bars on my phone",Network
+"please resolve this, extra amount deducted. additionally, call quality has degraded badly","Billing,Call Drop"
+"SIM IS INACTIVE. ON TOP OF THAT, CONNECTIVITY ISSUES SINCE LAST NIGHT","SIM,Network"
+data is not working at all plus my sim card is not working,"Data Speed,SIM"
+"please help me, CAN'T MAINTAIN ANY CALL FOR LONG",Call Drop
+lte speed is very poor,Data Speed
+"lte speed is very poor, very frustrated",Data Speed
+having major call drop issues,Call Drop
+"can't download anything, speed is 0 and can't make or receive any calls, no network","Data Speed,Network"
+SIM CARD NOT WORKING. ALSO PAGES WON'T LOAD ON MOBILE DATA. ALSO MY INVOICE DOESN'T MATCH MY USAGE,"SIM,Data Speed,Billing"
+"why was i charged more than usual, this is unacceptable",Billing
+"this is urgent, can't stream anything, too slow",Data Speed
+"please help me, Can'T Even Open Whatsapp, Data Too Slow",Data Speed
+"very frustrated, SIM CAUSING ISSUES",SIM
+"THEY TOOK EXTRA MONEY FROM ME. ADDITIONALLY, CALL QUALITY HAS DEGRADED BADLY, need help","Billing,Call Drop"
+"call disconnects after 2 minutes. additionally, extra deduction from my balance. additionally, network not working at all, very frustrated","Call Drop,Billing,Network"
+"this is urgent, Getting Only 2G Speed On 4G Plan",Data Speed
+WHY IS MY SIM CARD BLOCKED & CAN'T GET ONLINE AT ALL & BILLING MISMATCH IN INVOICE,"SIM,Network,Billing"
+audio breaks during calls,Call Drop
+incoming calls dropping immediately,Call Drop
+"pls fix it, every call drops within seconds, and also been without network for hours","Call Drop,Network"
+"i'm fed up, throttled my data for no reason plus refund not processed yet","Data Speed,Billing"
+"i'm fed up, extra deduction from my balance, also please activate my sim card","Billing,SIM"
+"please refund the extra amount, do something about it",Billing
+"very frustrated, my bill is way too high this month",Billing
+"billing mismatch in invoice. also data speed is terrible, do something about it","Billing,Data Speed"
+coverage is terrible here,Network
+"LTE speed is very poor and zero signal strength at my location, please resolve this","Data Speed,Network"
+"been waiting for days, No connectivity available",Network
+"pls fix it, voice keeps breaking up on calls",Call Drop
+"please resolve this, sim is showing not registered. also 4g not working properly","SIM,Data Speed"
+"need help, sim card error, please help",SIM
+call drop issue since yesterday,Call Drop
+DATA SPEED IS TERRIBLE,Data Speed
+i was overcharged on my bill. also can't hear the other person clearly. also airtel network is down,"Billing,Call Drop,Network"
+"network problem since 2 days, i'm fed up",Network
+"sim is showing not registered, need help",SIM
+my data pack is active but no speed,Data Speed
+my invoice doesn't match my usage,Billing
+"please resolve this, THERE IS NO NETWORK COVERAGE HERE",Network
+"data nt wrking properly. also charged even after cancellation, fix this asap","Data Speed,Billing"
+PLEASE REFUND THE EXTRA AMOUNT,Billing
+"Call Disconnects After 2 Minutes. Also Can'T Even Open Whatsapp, Data Too Slow. Also There Is No Network Coverage Here, really annoyed","Call Drop,Data Speed,Network"
+"sim not activated yet, pls fix it",SIM
+"can't get online at all, pls fix it",Network
+"getting only 2G speed on 4G plan, this is unacceptable",Data Speed
+"please resolve this, new sim not getting activated",SIM
+"CALL DISCONNECTS AFTER 2 MINUTES. ADDITIONALLY, THE BILLS ARE INCORRECT, I OVERPAID","Call Drop,Billing"
+"what kind of service is this, my data pack is active but no speed",Data Speed
+"sim registration failed, need help",SIM
+"SIM CARD IS DAMAGED AND NOT READING, do something about it",SIM
+"audio breaks during calls & apps not loading due to slow data, please resolve this","Call Drop,Data Speed"
+my sim stopped working suddenly,SIM
+voice quality is terrible,Call Drop
+"been waiting for days, Refund Not Processed Yet And Sim Activation Is Taking Too Long And 4G Not Working Properly","Billing,SIM,Data Speed"
+"network keeps disconnecting, very frustrated",Network
+network outage since morning. also call gets dropped mid conversation,"Network,Call Drop"
+No signal in my area,Network
+"Extra Deduction From My Balance, please help me",Billing
+"voice keeps breaking up on calls, and also can't stream anything, too slow, been waiting for days","Call Drop,Data Speed"
+"outgoing calls not connecting plus my phone shows no bars plus please activate my sim card, terrible service","Call Drop,Network,SIM"
+"overpaid on my last bill pls refund, also sim swap nt completed","Billing,SIM"
+My Phone Shows No Bars,Network
+"Sim Malfunction. On Top Of That, Completely Offline, No Network, please resolve this","SIM,Network"
+"do something about it, lte speed is very poor",Data Speed
+"this is urgent, outgoing calls not connecting",Call Drop
+"Sim Blocked Unexpectedly, need help",SIM
+"Browsing Is Extremely Slow. On Top Of That, Can'T Activate My New Sim","Data Speed,SIM"
+"please help me, sim not recognized by phone & please refund the extra amount & static noise during calls","SIM,Billing,Call Drop"
+"The Bills Are Incorrect, I Overpaid, sort this out",Billing
+"do something about it, charges don't match what i used",Billing
+"extra deduction from my balance, terrible service",Billing
+"my invoice doesn't match my usage. on top of that, internet keeps disconnecting, been waiting for days","Billing,Data Speed"
+"sort this out, my data pack is active but no speed, also my sim card is not working, also there's an outage in my locality","Data Speed,SIM,Network"
+"my sim card is not working and billing mismatch in invoice, sort this out","SIM,Billing"
+can't complete a single call,Call Drop
+"Internet Speed Is Very Slow, please help me",Data Speed
+calls get cut when i move. also sim causing issues,"Call Drop,SIM"
+SIM CARD ISSUE AFTER PORTING AND BROWSING IS EXTREMELY SLOW,"SIM,Data Speed"
+"sim is showing not registered, need help",SIM
+why is there no network today. also why was i charged more than usual,"Network,Billing"
+"i'm fed up, sim causing issues, and also data is not working at all","SIM,Data Speed"
+"been waiting for days, unexpected charges on my account",Billing
+data not working properly plus phone says no service,"Data Speed,Network"
+"this is urgent, voice breaks during call",Call Drop
+"Sim Registration Failed, fix this asap",SIM
+money cut from my account wrongly,Billing
+"sort this out, Network Is Completely Dead",Network
+"need help, having sim related problems",SIM
+"outgoing calls not connecting, this is unacceptable",Call Drop
+"really annoyed, mobile data is crawling",Data Speed
+"voice quality is terrible, and also my bill is way too high this month","Call Drop,Billing"
+"very frustrated, slow internet on my mobile",Data Speed
+"Sim Not Detecting In My Phone, really annoyed",SIM
+"Sim Not Working Properly, sort this out",SIM
+"calls cut out every few minutes, terrible service",Call Drop
+"do something about it, internet keeps disconnecting",Data Speed
+"Facing Sim Issues Since Morning, please resolve this",SIM
+"pages won't load on mobile data & phone hangs up by itself during calls, please help me","Data Speed,Call Drop"
+i need a refund for the extra charge,Billing
+can't hear the other person clearly & data speed has dropped drastically,"Call Drop,Data Speed"
+"my sim has been blocked, very frustrated",SIM
+Data Connection Drops Every Few Minutes,Data Speed
+"very frustrated, mobile data is crawling plus sim not activated yet plus airtel network is down","Data Speed,SIM,Network"
+"SIM NOT RECOGNIZED BY PHONE, ALSO MY DATA PACK IS ACTIVE BUT NO SPEED","SIM,Data Speed"
+"web pages take forever to load, terrible service",Data Speed
+"pls fix it, the bills are incorrect, i overpaid. On top of that, mobile data is crawling","Billing,Data Speed"
+"terrible service, they took extra money from me",Billing
+refund not processed yet,Billing
+"Sim Card Error, Please Help, please resolve this",SIM
+"i'm fed up, There Is No Network Coverage Here & Can'T Download Anything, Speed Is 0","Network,Data Speed"
+"terrible service, Can'T Hear The Other Person Clearly Plus Sim Is Inactive Plus Airtel Network Is Down","Call Drop,SIM,Network"
+network problem since 2 days,Network
+"been waiting for days, Please Refund The Extra Amount",Billing
+"network not working at all. On top of that, my sim card is not working, fix this asap","Network,SIM"
+"please help me, DOUBLE CHARGED FOR THE SAME SERVICE & GETTING ONLY 2G SPEED ON 4G PLAN","Billing,Data Speed"
+"sort this out, pages won't load on mobile data plus refund not processed yet","Data Speed,Billing"
+"SIM NOT DETECTING IN MY PHONE, AND ALSO CALLS DROPPING FREQUENTLY, AND ALSO CAN'T CONNECT TO THE NETWORK, need help","SIM,Call Drop,Network"
+"i paid extra, need money back",Billing
+refund not processed yet,Billing
+"network keeps disconnecting and videos are buffering non-stop, please help me","Network,Data Speed"
+5G Speed Is Worse Than 3G,Data Speed
+"i'm fed up, frequent call failures",Call Drop
+"they took extra money from me and internet keeps disconnecting, do something about it","Billing,Data Speed"
+"Data Connection Drops Every Few Minutes. Also Sim Is Blocked For No Reason. Also Got Charged Twice For The Same Thing, please help me","Data Speed,SIM,Billing"
+"sim card is damaged and not reading, also static noise during calls","SIM,Call Drop"
+DATA IS NOT WORKING AT ALL AND CAN'T HEAR THE OTHER PERSON CLEARLY AND PLEASE ACTIVATE MY SIM CARD,"Data Speed,Call Drop,SIM"
+"please activate my sim card, i'm fed up",SIM
+"please help me, Slow Internet On My Mobile & Coverage Is Terrible Here","Data Speed,Network"
+"do something about it, data speed is terrible, and also sim not working properly","Data Speed,SIM"
+"having major call drop issues, sort this out",Call Drop
+speed test shows very low speeds,Data Speed
+"fix this asap, CAN'T COMPLETE A SINGLE CALL",Call Drop
+"5g speed is worse than 3g plus cannot maintain call connection plus why is there no network today, please help me","Data Speed,Call Drop,Network"
+"i was overcharged on my bill, pls fix it",Billing
+"i'm fed up, my data pack is active but no speed plus call disconnects after 2 minutes","Data Speed,Call Drop"
+"Sim Blocked Unexpectedly, And Also Not Getting Any Signal Since Yesterday, do something about it","SIM,Network"
+"this is urgent, sim got deactivated automatically. additionally, connectivity issues since last night","SIM,Network"
+"Internet speed is very slow, and also can't get online at all, need help","Data Speed,Network"
+My Data Pack Is Active But No Speed,Data Speed
+"Voice Breaks During Call & Extra Deduction From My Balance, been waiting for days","Call Drop,Billing"
+"network down in my area. additionally, calls cut out every few minutes, this is urgent","Network,Call Drop"
+"what kind of service is this, Can'T Complete A Single Call",Call Drop
+"calls get cut when i move, and also airtel network is down","Call Drop,Network"
+"been waiting for days, the bill amount is wrong",Billing
+"need help, SIM BLOCKED UNEXPECTEDLY",SIM
+throttled my data for no reason,Data Speed
+"sort this out, Data Not Working Properly",Data Speed
+"pls fix it, my internet is extremely slow plus incorrect bill charged","Data Speed,Billing"
+"every call drops within seconds. On top of that, why was i charged more than usual. On top of that, getting only 2G speed on 4G plan","Call Drop,Billing,Data Speed"
+"really annoyed, data connection unstable",Data Speed
+4G nt working properly,Data Speed
+money cut from my account wrongly,Billing
+"this is unacceptable, refund nt processed yet",Billing
+"do something about it, airtel network is down",Network
+"can't stream anything, too slow. On top of that, sim card shows invalid, do something about it","Data Speed,SIM"
+"Cannot maintain call connection. On top of that, sim not detecting in my phone","Call Drop,SIM"
+SIM IS INACTIVE,SIM
+"this is urgent, CAN'T MAKE OR RECEIVE ANY CALLS, NO NETWORK",Network
+billing issue with my prepaid plan,Billing
+Apps Not Loading Due To Slow Data And Network Problem Since 2 Days,"Data Speed,Network"
+"very frustrated, slow internet on my mobile",Data Speed
+"been waiting for days, Incoming Calls Dropping Immediately",Call Drop
+"fix this asap, audio breaks during calls, also my phone shows no bars","Call Drop,Network"
+can't get online at all and charged even after cancellation,"Network,Billing"
+CAN'T GET ONLINE AT ALL,Network
+"throttled my data for no reason, terrible service",Data Speed
+"5G speed is worse than 3G. Additionally, unexpected charges on my account. Additionally, airtel network is down","Data Speed,Billing,Network"
+Tower Seems To Be Down,Network
+"sim keeps disconnecting from network, please resolve this",SIM
+WHY WAS I CHARGED MORE THAN USUAL,Billing
+"do something about it, BILLING ISSUE WITH MY PREPAID PLAN",Billing
+my sim stopped working suddenly and pages won't load on mobile data,"SIM,Data Speed"
+"airtel network is down and sim swap not completed, this is urgent","Network,SIM"
+"SLOW INTERNET ON MY MOBILE, AND ALSO INCORRECT BILL CHARGED","Data Speed,Billing"
+"i paid extra, need money back & call drop issue since yesterday, very frustrated","Billing,Call Drop"
+"please resolve this, sim keeps disconnecting from network",SIM
+got charged twice for the same thing and why is my sim card blocked,"Billing,SIM"
+"please help me, extra deduction from my balance",Billing
+Extra Amount Deducted. Also Calls Cut Out Every Few Minutes. Also Sim Blocked Unexpectedly,"Billing,Call Drop,SIM"
+"need help, the call just died in the middle",Call Drop
+"pls fix it, calls are getting cut frequently, also phone says no service","Call Drop,Network"
+"really annoyed, THE BILL AMOUNT IS WRONG",Billing
+"sort this out, Data connection unstable and sim says no service","Data Speed,SIM"
+"sim not activated yet, what kind of service is this",SIM
+"There'S An Outage In My Locality. On Top Of That, New Sim Not Getting Activated","Network,SIM"
+"sim not detecting in my phone, sort this out",SIM
+"really annoyed, sim swap not completed and payment was deducted but plan not activated","SIM,Billing"
+"network not working at all plus call quality has degraded badly, very frustrated","Network,Call Drop"
+"Sim Delay In Network, pls fix it",SIM
+"Sim Not Working Properly, And Also Call Quality Has Degraded Badly, And Also Unexpected Charges On My Account, this is unacceptable","SIM,Call Drop,Billing"
+sim got deactivated automatically and charged for a plan i didn't subscribe to,"SIM,Billing"
+"really annoyed, youtube keeps buffering, and also incorrect bill charged","Data Speed,Billing"
+THROTTLED MY DATA FOR NO REASON,Data Speed
+"NEW SIM NOT GETTING ACTIVATED. ADDITIONALLY, DATA SPEED HAS DROPPED DRASTICALLY","SIM,Data Speed"
+"network outage since morning, very frustrated",Network
+"my sim stopped working suddenly, please help me",SIM
+"do something about it, i was overcharged on my bill and can't connect to the network","Billing,Network"
+"why was i charged more than usual, terrible service",Billing
+"data speed has dropped drastically, this is urgent",Data Speed
+"phone says no service, and also internet barely works, and also inserted the sim but it says invalid","Network,Data Speed,SIM"
+"i need a refund for the extra charge. additionally, sim delay in network, this is urgent","Billing,SIM"
+speed test shows very low speeds,Data Speed
+"Voice Quality Is Terrible. Additionally, Not Getting Any Signal Since Yesterday","Call Drop,Network"
+"not getting any signal since yesterday, very frustrated",Network
+"my bill is way too high this month, fix this asap",Billing
+they took extra money from me. also sim says no service,"Billing,SIM"
+"fix this asap, can't activate my new SIM",SIM
+internet not working on my phone. also double charged for the same service,"Data Speed,Billing"
+"fix this asap, sim not activated yet",SIM
+"sim not detecting in my phone, this is urgent",SIM
+payment was deducted but plan not activated,Billing
+"really annoyed, my phone can't find any network",Network
+"SIM NOT ACTIVATED, i'm fed up",SIM
+call gets dropped mid conversation. also sim is inactive,"Call Drop,SIM"
+"SIM blocked unexpectedly, also tower seems to be down","SIM,Network"
+the sim i received doesn't work,SIM
+"I WAS OVERCHARGED ON MY BILL, please resolve this",Billing
+SIM NOT RECOGNIZED BY PHONE,SIM
+"really annoyed, Sim Not Activated, And Also My Phone Shows No Bars","SIM,Network"
+overbilled for data usage plus my sim has been blocked,"Billing,SIM"
+"need help, 4G NOT WORKING PROPERLY. ON TOP OF THAT, BILLING ERROR ON MY STATEMENT","Data Speed,Billing"
+"got charged twice for the same thing. on top of that, sim card is damaged and not reading","Billing,SIM"
+"this is urgent, My Call Keeps Getting Disconnected",Call Drop
+"Unable To Have A Proper Conversation. On Top Of That, Billing Issue With My Prepaid Plan, terrible service","Call Drop,Billing"
+"having major call drop issues, been waiting for days",Call Drop
+"my bill is way too high this month, also static noise during calls, really annoyed","Billing,Call Drop"
+TOWER SEEMS TO BE DOWN,Network
+"LTE speed is very poor. Additionally, Cannot maintain call connection. Additionally, sim not detecting in my phone, what kind of service is this","Data Speed,Call Drop,SIM"
+"been waiting for days, FREQUENT CALL FAILURES",Call Drop
+"why is there no network today & my sim has been blocked & phone hangs up by itself during calls, this is urgent","Network,SIM,Call Drop"
+"please resolve this, Why Is There No Network Today, And Also My Calls Keep Failing","Network,Call Drop"
+"i have no service at all plus my invoice doesn't match my usage, this is unacceptable","Network,Billing"
+"this is urgent, coverage is terrible here",Network
+"connectivity issues since last night, and also sim blocked unexpectedly","Network,SIM"
+sim activation is taking too long,SIM
+"i'm fed up, voice call quality is very bad, and also browsing is extremely slow","Call Drop,Data Speed"
+"do something about it, Esim Activation Failed. On Top Of That, Unexpected Charges On My Account","SIM,Billing"
+Calls Cut Out Every Few Minutes,Call Drop
+"PLEASE ACTIVATE MY SIM CARD, AND ALSO LTE SPEED IS VERY POOR, very frustrated","SIM,Data Speed"
+"this is urgent, can't stream anything, too slow",Data Speed
+"CALL GETS DROPPED MID CONVERSATION. ADDITIONALLY, BALANCE DEDUCTED WITHOUT ANY REASON, i'm fed up","Call Drop,Billing"
+"i have no service at all and Data connection unstable, really annoyed","Network,Data Speed"
+"please resolve this, call drop issue since yesterday",Call Drop
+POSTPAID BILL HAS ERRORS,Billing
+my sim card is not working,SIM
+"i'm fed up, mobile network is not available. also got charged twice for the same thing","Network,Billing"
+"DATA CONNECTION DROPS EVERY FEW MINUTES. ON TOP OF THAT, VOICE CALL QUALITY IS VERY BAD","Data Speed,Call Drop"
+"my bill is way too high this month, and also data speed has dropped drastically","Billing,Data Speed"
+"need help, billing issue with my prepaid plan. on top of that, can't download anything, speed is 0","Billing,Data Speed"
+data is not working at all,Data Speed
+the call just died in the middle,Call Drop
+"can't even open whatsapp, data too slow",Data Speed
+"DATA CONNECTION UNSTABLE, sort this out",Data Speed
+"pathetic data speeds, and also network keeps disconnecting","Data Speed,Network"
+"voice call quality is very bad, need help",Call Drop
+"sim is showing not registered, please help me",SIM
+voice keeps breaking up on calls,Call Drop
+"do something about it, THE BILLS ARE INCORRECT, I OVERPAID & INTERNET KEEPS DISCONNECTING","Billing,Data Speed"
+"pls fix it, data not working properly. additionally, sim swap not completed","Data Speed,SIM"
+"SIM CARD SHOWS INVALID. ALSO BALANCE DEDUCTED WITHOUT ANY REASON, terrible service","SIM,Billing"
+"CAN'T EVEN OPEN WHATSAPP, DATA TOO SLOW, sort this out",Data Speed
+"sim delay in network. additionally, voice breaks during call, need help","SIM,Call Drop"
+"really annoyed, calls are getting cut frequently and signal dropping to zero","Call Drop,Network"
+"please resolve this, data not working properly plus connectivity issues since last night","Data Speed,Network"
+"data connection unstable. also there is no network coverage here, very frustrated","Data Speed,Network"
+"getting only 2G speed on 4G plan, this is unacceptable",Data Speed
+"my internet is extremely slow, please help me",Data Speed
+"calls not going through properly, need help",Call Drop
+can't get online at all,Network
+"very frustrated, call drops every time i try to talk",Call Drop
+"voice call quality is very bad, this is urgent",Call Drop
+SIM IS GIVING TROUBLE,SIM
+"EXTRA AMOUNT DEDUCTED, ALSO CALL DROP ISSUE SINCE YESTERDAY","Billing,Call Drop"
+"i'm fed up, why was i charged more than usual, and also no connectivity available","Billing,Network"
+"data speed is terrible, pls fix it",Data Speed
+"Internet speed is very slow plus i need a refund for the extra charge, need help","Data Speed,Billing"
+"very frustrated, NO BARS ON MY PHONE",Network
+"can't hear the other person clearly, terrible service",Call Drop
+no signal in my area. also videos are buffering non-stop,"Network,Data Speed"
+balance deducted without any reason,Billing
+MY PHONE CAN'T FIND ANY NETWORK,Network
+my phone shows no bars,Network
+calls are getting cut frequently,Call Drop
+"this is urgent, I NEED A REFUND FOR THE EXTRA CHARGE PLUS NETWORK PROBLEM SINCE 2 DAYS PLUS CAN'T COMPLETE A SINGLE CALL","Billing,Network,Call Drop"
+money cut from my account wrongly,Billing
+"having major call drop issues, i'm fed up",Call Drop
+"Please Activate My Sim Card, terrible service",SIM
+sim not activated & balance deducted without any reason,"SIM,Billing"
+my phone can't find any network,Network
+SIM KEEPS DISCONNECTING FROM NETWORK,SIM
+the bill amount is wrong & having sim related problems,"Billing,SIM"
+"CAN'T DOWNLOAD ANYTHING, SPEED IS 0 PLUS CALL DROPS EVERY TIME I TRY TO TALK","Data Speed,Call Drop"
+"MY SIM HAS BEEN BLOCKED, very frustrated",SIM
+"my internet is extremely slow, also the call just died in the middle, also zero signal strength at my location, sort this out","Data Speed,Call Drop,Network"
+"this is unacceptable, pages won't load on mobile data",Data Speed
+sim delay in network and money cut from my account wrongly,"SIM,Billing"
+"terrible service, internet barely works",Data Speed
+"please help me, facing sim issues since morning, and also calls dropping frequently","SIM,Call Drop"
+OVERBILLED FOR DATA USAGE & PAGES WON'T LOAD ON MOBILE DATA,"Billing,Data Speed"
+NO CONNECTIVITY AVAILABLE,Network
+"SIM NOT RECOGNIZED BY PHONE. ON TOP OF THAT, GOT CHARGED TWICE FOR THE SAME THING","SIM,Billing"
+my phone shows no bars,Network
+"sim card not working plus zero signal strength at my location plus refund not processed yet, what kind of service is this","SIM,Network,Billing"
+"pls resolve this, My Internet Is Extremely Slow. Additionally, Sim Card Shows Invalid","Data Speed,SIM"
+"slow internet on my mobile. on top of that, phone says no service, need help","Data Speed,Network"
+"sim keeps disconnecting from network, and also can't make or receive any calls, no network","SIM,Network"
+sim says no service plus data speed is terrible plus billing issue with my prepaid plan,"SIM,Data Speed,Billing"
+"do something about it, Esim Activation Failed",SIM
+"can't download anything, speed is 0 plus incoming calls dropping immediately","Data Speed,Call Drop"
+"not getting any signal since yesterday, i'm fed up",Network
+"fix this asap, the bills are incorrect, i overpaid",Billing
+can't complete a single call and data not working properly,"Call Drop,Data Speed"
+"completely offline, no network, also my sim has been blocked, fix this asap","Network,SIM"
+call gets dropped mid conversation,Call Drop
+"can't make or receive any calls, no network, sort this out",Network
+wrong amount charged to my account,Billing
+"i have no service at all. On top of that, sim not detecting in my phone","Network,SIM"
+Sim Card Issue After Porting & Charged Even After Cancellation,"SIM,Billing"
+"Phone Says No Service, i'm fed up",Network
+NO SIGNAL IN MY AREA,Network
+"sim is blocked for no reason, and also network keeps disconnecting, fix this asap","SIM,Network"
+"please help me, why was i charged more than usual",Billing
+the sim i received doesn't work & no bars on my phone,"SIM,Network"
+"can't get online at all, please resolve this",Network
+"fix this asap, frequent call failures, and also inserted the sim but it says invalid","Call Drop,SIM"
+I HAVE NO SERVICE AT ALL,Network
+"unable to have a proper conversation. additionally, incorrect bill charged, pls fix it","Call Drop,Billing"
+balance deducted without any reason,Billing
+"been without network for hours. On top of that, ported sim is not working, very frustrated","Network,SIM"
+"SIM IS SHOWING NOT REGISTERED, ALSO CAN'T DOWNLOAD ANYTHING, SPEED IS 0","SIM,Data Speed"
+the sim i received doesn't work plus network is completely dead,"SIM,Network"
+"unable to have a proper conversation. additionally, my sim stopped working suddenly","Call Drop,SIM"
+Sim Swap Not Completed,SIM
+"fix this asap, my data pack is active but no speed",Data Speed
+can't complete a single call. also network keeps disconnecting,"Call Drop,Network"
+"pls fix it, pathetic data speeds",Data Speed
+"very frustrated, MY INVOICE DOESN'T MATCH MY USAGE",Billing
+"can't get online at all, and also sim problem with connectivity, and also the bill amount is wrong, please help me","Network,SIM,Billing"
+"DATA NOT WORKING PROPERLY. ON TOP OF THAT, I WAS OVERCHARGED ON MY BILL","Data Speed,Billing"
+Refund Not Processed Yet Plus Been Without Network For Hours,"Billing,Network"
+sim causing network delay,SIM
+getting only 2g speed on 4g plan,Data Speed
+"call drop issue since yesterday. on top of that, speed test shows very low speeds","Call Drop,Data Speed"
+"this is urgent, having major call drop issues and slow internet on my mobile and i have no service at all","Call Drop,Data Speed,Network"
+"money cut from my account wrongly, what kind of service is this",Billing
+my phone shows no bars,Network
+"fix this asap, call quality has degraded badly",Call Drop
+NETWORK OUTAGE SINCE MORNING,Network
+outgoing calls not connecting,Call Drop
+"Unable To Have A Proper Conversation, Also Sim Card Issue After Porting, Also There'S An Outage In My Locality, this is unacceptable","Call Drop,SIM,Network"
+"SIM NOT WORKING PROPERLY, fix this asap",SIM
+"Please Refund The Extra Amount. Additionally, Sim Is Blocked For No Reason","Billing,SIM"
+"calls cut out every few minutes, i'm fed up",Call Drop
+"terrible service, pages won't load on mobile data. on top of that, payment was deducted but plan not activated","Data Speed,Billing"
+SIM SAYS NO SERVICE,SIM
+new sim not getting activated,SIM
+speed test shows very low speeds,Data Speed
+sim activation is taking too long,SIM
+mobile data is crawling,Data Speed
+"can't make or receive any calls, no network",Network
+"sort this out, voice call quality is very bad",Call Drop
+"do something about it, audio breaks during calls",Call Drop
+"coverage is terrible here, terrible service",Network
+data speed is terrible,Data Speed
+connectivity issues since last night,Network
+"need help, can't complete a single call, also network is completely dead","Call Drop,Network"
+"sort this out, sim not working properly and calls dropping frequently","SIM,Call Drop"
+need to replace my sim,SIM
+"incoming calls dropping immediately. additionally, my sim card is not working","Call Drop,SIM"
+"very frustrated, can't activate my new SIM",SIM
+"terrible service, BALANCE DEDUCTED WITHOUT ANY REASON. ALSO HAVING MAJOR CALL DROP ISSUES","Billing,Call Drop"
+"this is urgent, i was overcharged on my bill and No connectivity available","Billing,Network"
+"do something about it, COVERAGE IS TERRIBLE HERE AND CALL DISCONNECTS AFTER 2 MINUTES","Network,Call Drop"
+"what kind of service is this, speed test shows very low speeds",Data Speed
+"CAN'T HEAR THE OTHER PERSON CLEARLY & NETWORK DOWN IN MY AREA & SIM CARD NOT WORKING, do something about it","Call Drop,Network,SIM"
+"voice keeps breaking up on calls. Additionally, sim keeps disconnecting from network","Call Drop,SIM"
+"MY PHONE CAN'T FIND ANY NETWORK. ALSO THE CALL JUST DIED IN THE MIDDLE. ALSO MY SIM STOPPED WORKING SUDDENLY, really annoyed","Network,Call Drop,SIM"
+"i have no service at all, also esim activation failed, fix this asap","Network,SIM"
+"this is urgent, call drop issue since yesterday",Call Drop
+"4G NOT WORKING PROPERLY PLUS THEY TOOK EXTRA MONEY FROM ME, need help","Data Speed,Billing"
+"the call just died in the middle and why was i charged more than usual, please help me","Call Drop,Billing"
+"this is unacceptable, can't stream anything, too slow",Data Speed
+"4G Not Working Properly, very frustrated",Data Speed
+"this is urgent, having major call drop issues",Call Drop
+"need help, data not working properly, also charged even after cancellation","Data Speed,Billing"
+voice call quality is very bad,Call Drop
+"payment was deducted but plan not activated, terrible service",Billing
+Outgoing Calls Not Connecting Plus Speed Test Shows Very Low Speeds,"Call Drop,Data Speed"
+"can't maintain any call for long, terrible service",Call Drop
+"really annoyed, there's an outage in my locality",Network
+"overbilled for data usage, please help me",Billing
+SPEED TEST SHOWS VERY LOW SPEEDS,Data Speed
+"please help me, the bill amount is wrong",Billing
+"been waiting for days, BILLING MISMATCH IN INVOICE",Billing
+"zero signal strength at my location, sort this out",Network
+"been waiting for days, please activate my sim card",SIM
+slow internet on my mobile,Data Speed
+"network not working at all, also call quality has degraded badly, also internet keeps disconnecting","Network,Call Drop,Data Speed"
+having sim related problems,SIM
+"network not working at all, and also having sim related problems, and also postpaid bill has errors","Network,SIM,Billing"
+"network down in my area, fix this asap",Network
+calls get cut when i move,Call Drop
+INCORRECT BILL CHARGED & SIM CARD ISSUE AFTER PORTING,"Billing,SIM"
+"can't make or receive any calls, no network, also incoming calls dropping immediately, sort this out","Network,Call Drop"
+"Sim Says No Service. Additionally, Refund Not Processed Yet","SIM,Billing"
+"MOBILE DATA IS CRAWLING, pls help me",Data Speed
+"sim keeps disconnecting from network. additionally, my calls keep failing, do something about it","SIM,Call Drop"
+"The Bill Amount Is Wrong. Additionally, Phone Says No Service","Billing,Network"
+My Phone Shows No Bars,Network
+"voice keeps breaking up on calls, and also data is not working at all, and also airtel network is down","Call Drop,Data Speed,Network"
+"can't download anything, speed is 0, this is urgent",Data Speed
+"I Was Overcharged On My Bill. On Top Of That, Been Without Network For Hours. On Top Of That, Calls Cut Out Every Few Minutes, very frustrated","Billing,Network,Call Drop"
+"having major call drop issues. Additionally, videos are buffering non-stop. Additionally, No connectivity available, pls fix it","Call Drop,Data Speed,Network"
+"network down in my area & youtube keeps buffering, please help me","Network,Data Speed"
+"this is unacceptable, Network outage since morning. On top of that, money cut from my account wrongly","Network,Billing"
+"calls nt going through properly and i paid extra, need money back, this is unacceptable","Call Drop,Billing"
+FREQUENT CALL FAILURES,Call Drop
+"calls cut out every few minutes & i paid extra, need money back","Call Drop,Billing"
+"INTERNET SPEED IS VERY SLOW, AND ALSO PHONE SAYS NO SERVICE","Data Speed,Network"
+"need help, Call Disconnects After 2 Minutes, And Also Sim Activation Is Taking Too Long","Call Drop,SIM"
+"FACING SIM ISSUES SINCE MORNING. ADDITIONALLY, MY INVOICE DOESN'T MATCH MY USAGE","SIM,Billing"
+"pls fix it, having major call drop issues. Additionally, phone says no service","Call Drop,Network"
+"this is urgent, ZERO SIGNAL STRENGTH AT MY LOCATION",Network
+"this is unacceptable, having sim related problems",SIM
+THE BILL AMOUNT IS WRONG,Billing
+"fix this asap, internet not working on my phone, and also the bills are incorrect, i overpaid","Data Speed,Billing"
+"been waiting for days, SIM NOT RECOGNIZED BY PHONE. ADDITIONALLY, VOICE BREAKS DURING CALL","SIM,Call Drop"
+"my sim stopped working suddenly. additionally, internet not working on my phone. additionally, there's an outage in my locality, i'm fed up","SIM,Data Speed,Network"
+"this is unacceptable, Sim Problem With Connectivity",SIM
+inserted the sim but it says invalid,SIM
+BROWSING IS EXTREMELY SLOW,Data Speed
+"this is urgent, Data connection unstable",Data Speed
+"been without network for hours, terrible service",Network
+LTE speed is very poor,Data Speed
+"sim card issue after porting, also can't hear the other person clearly","SIM,Call Drop"
+network outage since morning,Network
+"Can'T Stream Anything, Too Slow, i'm fed up",Data Speed
+"need help, Can'T Maintain Any Call For Long",Call Drop
+"CAN'T GET ONLINE AT ALL, need help",Network
+"please resolve this, billing mismatch in invoice",Billing
+"completely offline, no network. additionally, billing mismatch in invoice, this is unacceptable","Network,Billing"
+"sim card error, please help, do something about it",SIM
+"Inserted The Sim But It Says Invalid, this is unacceptable",SIM
+"extra amount deducted, very frustrated",Billing
+Incoming Calls Dropping Immediately,Call Drop
+phone says no service,Network
+"my bill is way too high this month. Additionally, can't hear the other person clearly. Additionally, tower seems to be down","Billing,Call Drop,Network"
+SLOW INTERNET ON MY MOBILE,Data Speed
+"terrible service, wrong amount charged to my account",Billing
+"been waiting for days, NETWORK IS COMPLETELY DEAD",Network
+they took extra money from me. also signal dropping to zero,"Billing,Network"
+call drop issue since yesterday,Call Drop
+"speed test shows very low speeds. additionally, please refund the extra amount, this is urgent","Data Speed,Billing"
+"what kind of service is this, Browsing Is Extremely Slow. On Top Of That, Charged For A Plan I Didn'T Subscribe To","Data Speed,Billing"
+"SIM card not working, i'm fed up",SIM
+"please help me, Network Is Completely Dead, And Also Slow Internet On My Mobile","Network,Data Speed"
+"sim is showing not registered. On top of that, Data connection unstable. On top of that, Incorrect bill charged","SIM,Data Speed,Billing"
+Please Activate My Sim Card,SIM
+sim swap not completed,SIM
+"do something about it, cannot maintain call connection, and also my phone shows no bars, and also sim is giving trouble","Call Drop,Network,SIM"
+"voice call quality is very bad. additionally, charges don't match what i used. additionally, there is no network coverage here, very frustrated","Call Drop,Billing,Network"
+"they took extra money from me, please help me",Billing
+can't hear the other person clearly,Call Drop
+Network Outage Since Morning,Network
+"the bill amount is wrong and can't complete a single call, sort this out","Billing,Call Drop"
+"network down in my area, been waiting for days",Network
+Charged Even After Cancellation. Also Internet Speed Is Very Slow,"Billing,Data Speed"
+"Phone Hangs Up By Itself During Calls, sort this out",Call Drop
+"fix this asap, can't get online at all",Network
+service outage in my region,Network
+"terrible service, postpaid bill has errors & videos are buffering non-stop","Billing,Data Speed"
+network prob since 2 days,Network
+"speed test shows very low speeds, what kind of service is this",Data Speed
+"sort this out, Billing Mismatch In Invoice & Why Is There No Network Today","Billing,Network"
+"can't stream anything, too slow plus voice breaks during call","Data Speed,Call Drop"
+"need help, network outage since morning",Network
+"terrible service, inserted the sim but it says invalid plus network is completely dead","SIM,Network"
+"can't make or receive any calls, no network. on top of that, esim activation failed","Network,SIM"
+"please help me, sim is blocked for no reason, and also can't even open whatsapp, data too slow","SIM,Data Speed"
+"voice call quality is very bad, do something about it",Call Drop
+"why is there no network today plus internet not working on my phone, this is urgent","Network,Data Speed"
+"this is urgent, sim problem with connectivity",SIM
+"pls fix it, balance deducted without any reason plus pages won't load on mobile data","Billing,Data Speed"
+"really annoyed, My Sim Stopped Working Suddenly",SIM
+Data Not Working Properly,Data Speed
+voice breaks during call. also pathetic data speeds,"Call Drop,Data Speed"
+"i'm fed up, billing mismatch in invoice",Billing
+"network problem since 2 days, and also incoming calls dropping immediately, please resolve this","Network,Call Drop"
+"DATA NOT WORKING PROPERLY. ADDITIONALLY, STATIC NOISE DURING CALLS, terrible service","Data Speed,Call Drop"
+"postpaid bill has errors. additionally, videos are buffering non-stop. additionally, sim not working properly","Billing,Data Speed,SIM"
+SIM blocked unexpectedly,SIM
+4G not working properly,Data Speed
+"this is urgent, My Phone Can'T Find Any Network. Also Overpaid On My Last Bill Please Refund","Network,Billing"
+"i'm fed up, call drop issue since yesterday",Call Drop
+"THE BILLS ARE INCORRECT, I OVERPAID, do something about it",Billing
+4g not working properly and payment was deducted but plan not activated,"Data Speed,Billing"
+"Can'T Connect To The Network, And Also Postpaid Bill Has Errors, And Also Sim Causing Issues","Network,Billing,SIM"
+MY INVOICE DOESN'T MATCH MY USAGE,Billing
+"5g speed is worse than 3g, do something about it",Data Speed
+Network Not Working At All & Data Speed Has Dropped Drastically & Voice Call Quality Is Very Bad,"Network,Data Speed,Call Drop"
+"really annoyed, THERE'S AN OUTAGE IN MY LOCALITY, AND ALSO INTERNET NOT WORKING ON MY PHONE","Network,Data Speed"
+"why was i charged more than usual, been waiting for days",Billing
+having sim related problems,SIM
+Incoming Calls Dropping Immediately,Call Drop
+"sim registration failed & Internet speed is very slow & No signal in my area, fix this asap","SIM,Data Speed,Network"
+CALL DISCONNECTS AFTER 2 MINUTES,Call Drop
+"i'm fed up, 4G not working properly, also frequent call failures","Data Speed,Call Drop"
+"sim activation is taking too long, i'm fed up",SIM
+"connectivity issues since last night, sort this out",Network
+"do something about it, speed test shows very low speeds. Also phone hangs up by itself during calls","Data Speed,Call Drop"
+"network keeps disconnecting, and also extra amount deducted, sort this out","Network,Billing"
+charges don't match what i used,Billing
+OUTGOING CALLS NOT CONNECTING. ALSO NETWORK DOWN IN MY AREA,"Call Drop,Network"
+"CALLS NOT GOING THROUGH PROPERLY. ADDITIONALLY, SIM GOT DEACTIVATED AUTOMATICALLY. ADDITIONALLY, PATHETIC DATA SPEEDS","Call Drop,SIM,Data Speed"
+my call keeps getting disconnected,Call Drop
+"been waiting for days, unable to have a proper conversation. on top of that, ported sim is not working","Call Drop,SIM"
+NETWORK NOT WORKING AT ALL,Network
+internet barely works,Data Speed
+"fix this asap, Overbilled For Data Usage & Sim Not Working Properly & Voice Call Quality Is Very Bad","Billing,SIM,Call Drop"
+"this is urgent, overpaid on my last bill please refund. On top of that, can't stream anything, too slow. On top of that, sim card shows invalid","Billing,Data Speed,SIM"
+"very frustrated, NETWORK OUTAGE SINCE MORNING",Network
+network problem since 2 days,Network
+"fix this asap, Audio Breaks During Calls",Call Drop
+"do something about it, why is there no network today, also ported sim is not working","Network,SIM"
+"need help, esim activation failed, also the bill amount is wrong","SIM,Billing"
+Billing Error On My Statement. Also Sim Activation Is Taking Too Long,"Billing,SIM"
+"data speed has dropped drastically, terrible service",Data Speed
+"this is urgent, sim card error, please help. Also call disconnects after 2 minutes","SIM,Call Drop"
+"MY PHONE CAN'T FIND ANY NETWORK, ALSO FREQUENT CALL FAILURES, really annoyed","Network,Call Drop"
+Network Keeps Disconnecting & Sim Swap Not Completed & My Internet Is Extremely Slow,"Network,SIM,Data Speed"
+CALL GETS DROPPED MID CONVERSATION. ALSO NO CONNECTIVITY AVAILABLE,"Call Drop,Network"
+"balance deducted without any reason, really annoyed",Billing
+"UNABLE TO HAVE A PROPER CONVERSATION, please help me",Call Drop
+"do something about it, voice breaks during call. additionally, can't connect to the network","Call Drop,Network"
+"sim causing network delay, really annoyed",SIM
+"data is not working at all, and also my invoice doesn't match my usage","Data Speed,Billing"
+i need a refund for the extra charge,Billing
+incoming calls dropping immediately,Call Drop
+"what kind of service is this, voice breaks during call",Call Drop
+"what kind of service is this, data connection unstable plus need to replace my sim","Data Speed,SIM"
+"what kind of service is this, EXTRA DEDUCTION FROM MY BALANCE",Billing
+"MY CALLS KEEP FAILING, AND ALSO CAN'T CONNECT TO THE NETWORK, please help me","Call Drop,Network"
+"sim not detecting in my phone, and also no bars on my phone","SIM,Network"
+"do something about it, INTERNET BARELY WORKS",Data Speed
+CALLS ARE GETTING CUT FREQUENTLY,Call Drop
+"calls not going through properly, need help",Call Drop
+"call disconnects after 2 minutes, please resolve this",Call Drop
+"terrible service, overpaid on my last bill please refund",Billing
+"speed test shows very low speeds, do something about it",Data Speed
+"terrible service, CALLS ARE GETTING CUT FREQUENTLY",Call Drop
+internet barely works plus sim not wrking properly plus mobile network is not available,"Data Speed,SIM,Network"
+Voice breaks during call,Call Drop
+"BROWSING IS EXTREMELY SLOW. ADDITIONALLY, NO CONNECTIVITY AVAILABLE","Data Speed,Network"
+"been waiting for days, airtel network is down",Network
+"calls get cut when i move, this is unacceptable",Call Drop
+"been waiting for days, data not working properly",Data Speed
+"really annoyed, sim not activated",SIM
+speed test shows very low speeds and my phone can't find any network,"Data Speed,Network"
+"please resolve this, can't stream anything, too slow",Data Speed
+"do something about it, phone hangs up by itself during calls & can't make or receive any calls, no network & data connection drops every few minutes","Call Drop,Network,Data Speed"
+i was overcharged on my bill,Billing
+"please refund the extra amount, and also been without network for hours, what kind of service is this","Billing,Network"
+"very frustrated, youtube keeps buffering",Data Speed
+"Can'T Download Anything, Speed Is 0, need help",Data Speed
+"fix this asap, Cannot maintain call connection",Call Drop
+"can't even open whatsapp, data too slow, very frustrated",Data Speed
+"Airtel Network Is Down. Additionally, Outgoing Calls Not Connecting. Additionally, Data Is Not Working At All, sort this out","Network,Call Drop,Data Speed"
+"pls fix it, youtube keeps buffering",Data Speed
+"data speed is terrible. additionally, network down in my area, fix this asap","Data Speed,Network"
+my internet is extremely slow,Data Speed
+"please resolve this, FACING SIM ISSUES SINCE MORNING",SIM
+INTERNET KEEPS DISCONNECTING,Data Speed
+voice call quality is very bad and new sim not getting activated,"Call Drop,SIM"
+"i have no service at all, also call quality has degraded badly, do something about it","Network,Call Drop"
+"this is unacceptable, sim is showing not registered",SIM
+extra amount deducted,Billing
+"money cut from my account wrongly, also frequent call failures, do something about it","Billing,Call Drop"
+"data not working properly. additionally, i was overcharged on my bill","Data Speed,Billing"
+"Please Activate My Sim Card, been waiting for days",SIM
+my sim stopped working suddenly. also unable to have a proper conversation,"SIM,Call Drop"
+calls get cut when i move & payment was deducted but plan not activated & been without network for hours,"Call Drop,Billing,Network"
+sim causing network delay and voice call quality is very bad,"SIM,Call Drop"
+"Can'T Complete A Single Call. On Top Of That, My Bill Is Way Too High This Month, what kind of service is this","Call Drop,Billing"
+BEEN WITHOUT NETWORK FOR HOURS,Network
+"network keeps disconnecting, do something about it",Network
+"fix this asap, can't even open whatsapp, data too slow",Data Speed
+"i'm fed up, Having Sim Related Problems",SIM
+"what kind of service is this, data is nt working at all",Data Speed
+"this is unacceptable, Speed Test Shows Very Low Speeds. Also Sim Got Deactivated Automatically. Also Billing Mismatch In Invoice","Data Speed,SIM,Billing"
+"lte speed is very poor, and also i need a refund for the extra charge","Data Speed,Billing"
+apps nt loading due to slow data,Data Speed
+"this is urgent, call gets dropped mid conversation, and also network keeps disconnecting","Call Drop,Network"
+"what kind of service is this, sim card shows invalid. Additionally, data is not working at all","SIM,Data Speed"
+"very frustrated, LTE speed is very poor",Data Speed
+"Can'T Maintain Any Call For Long, been waiting for days",Call Drop
+outgoing calls not connecting,Call Drop
+SIM card not working. Also money cut from my account wrongly,"SIM,Billing"
+"payment was deducted but plan not activated, really annoyed",Billing
+"very frustrated, my sim has been blocked",SIM
+"sort this out, speed test shows very low speeds and overbilled for data usage","Data Speed,Billing"
+"call drop issue since yesterday, pls fix it",Call Drop
+"Sim Card Not Working, really annoyed",SIM
+"Browsing Is Extremely Slow, really annoyed",Data Speed
+phone hangs up by itself during calls,Call Drop
+calls not going through properly,Call Drop
+"very frustrated, voice keeps breaking up on calls plus completely offline, no network plus browsing is extremely slow","Call Drop,Network,Data Speed"
+"sim got deactivated automatically. on top of that, videos are buffering non-stop. on top of that, i paid extra, need money back","SIM,Data Speed,Billing"
+4G NOT WORKING PROPERLY,Data Speed
+"very frustrated, can't hear the other person clearly & sim keeps disconnecting from network","Call Drop,SIM"
+my bill is way too high this month,Billing
+"sim activation is taking too long. Additionally, no bars on my phone. Additionally, money cut from my account wrongly","SIM,Network,Billing"
+"this is unacceptable, please refund the extra amount",Billing
+"new sim not getting activated. also i paid extra, need money back. also internet speed is very slow, pls fix it","SIM,Billing,Data Speed"
+"please help me, network down in my area plus inserted the sim but it says invalid plus every call drops within seconds","Network,SIM,Call Drop"
+Incorrect bill charged,Billing
+"CALLS CUT OUT EVERY FEW MINUTES, this is unacceptable",Call Drop
+"terrible service, BALANCE DEDUCTED WITHOUT ANY REASON PLUS SIM NOT RECOGNIZED BY PHONE","Billing,SIM"
+"calls get cut when i move and data is not working at all, sort this out","Call Drop,Data Speed"
+"HAVING MAJOR CALL DROP ISSUES, very frustrated",Call Drop
+"the bills are incorrect, i overpaid, terrible service",Billing
+"Mobile Network Is Not Available. Also Sim Not Recognized By Phone. Also Voice Quality Is Terrible, sort this out","Network,SIM,Call Drop"
+"been waiting for days, Billing mismatch in invoice",Billing
+"call gets dropped mid conversation, very frustrated",Call Drop
+"network down in my area, been waiting for days",Network
+"this is urgent, CAN'T MAKE OR RECEIVE ANY CALLS, NO NETWORK, AND ALSO VIDEOS ARE BUFFERING NON-STOP","Network,Data Speed"
+no connectivity available and billing mismatch in invoice,"Network,Billing"
+"please resolve this, audio breaks during calls",Call Drop
+"this is unacceptable, call drop issue since yesterday",Call Drop
+"calls nt going through properly. Additionally, why was i charged more than usual","Call Drop,Billing"
+voice call quality is very bad plus balance deducted without any reason plus sim registration failed,"Call Drop,Billing,SIM"
+"ported sim is not working. Also completely offline, no network. Also overpaid on my last bill please refund","SIM,Network,Billing"
+overpaid on my last bill please refund,Billing
+"fix this asap, SIM CARD NOT WORKING",SIM
+phone says no service,Network
+"this is unacceptable, sim is giving trouble. on top of that, extra amount deducted. on top of that, every call drops within seconds","SIM,Billing,Call Drop"
+sim card issue after porting,SIM
+"please help me, SIM MALFUNCTION. ON TOP OF THAT, CALLS NOT GOING THROUGH PROPERLY","SIM,Call Drop"
+"connectivity issues since last night, pls fix it",Network
+Internet Barely Works,Data Speed
+"data is not working at all, also having major call drop issues, also i paid extra, need money back","Data Speed,Call Drop,Billing"
+"i need a refund for the extra charge plus why is there no network today plus web pages take forever to load, pls fix it","Billing,Network,Data Speed"
+frequent call failures,Call Drop
+slow internet on my mobile,Data Speed
+"Postpaid Bill Has Errors, Also New Sim Not Getting Activated, really annoyed","Billing,SIM"
+"every call drops within seconds and slow internet on my mobile, pls fix it","Call Drop,Data Speed"
+"sort this out, Cannot maintain call connection",Call Drop
+"my phone can't find any network. Additionally, data is not working at all, this is unacceptable","Network,Data Speed"
+"PAYMENT WAS DEDUCTED BUT PLAN NOT ACTIVATED AND DATA IS NOT WORKING AT ALL AND SIM IS INACTIVE, this is urgent","Billing,Data Speed,SIM"
+My Phone Shows No Bars,Network
+my phone shows no bars and inserted the sim but it says invalid and every call drops within seconds,"Network,SIM,Call Drop"
+sim got deactivated automatically,SIM
+SIM SWAP NOT COMPLETED,SIM
+"been waiting for days, Refund Not Processed Yet",Billing
+BROWSING IS EXTREMELY SLOW & SIM IS GIVING TROUBLE,"Data Speed,SIM"
+"calls not going through properly, fix this asap",Call Drop
+call drops every time i try to talk,Call Drop
+"Why Was I Charged More Than Usual, very frustrated",Billing
+"sort this out, Can'T Even Open Whatsapp, Data Too Slow",Data Speed
+"5g speed is worse than 3g, i'm fed up",Data Speed
+"voice quality is terrible, and also can't even open whatsapp, data too slow","Call Drop,Data Speed"
+"Billing Mismatch In Invoice. Additionally, Frequent Call Failures. Additionally, Sim Got Deactivated Automatically, what kind of service is this","Billing,Call Drop,SIM"
+sim card is damaged and not reading,SIM
+"really annoyed, LTE speed is very poor",Data Speed
+"network down in my area, i'm fed up",Network
+"billing issue with my prepaid plan, i'm fed up",Billing
+data connection drops every few minutes,Data Speed
+"incoming calls dropping immediately plus overpaid on my last bill please refund, fix this asap","Call Drop,Billing"
+My Call Keeps Getting Disconnected,Call Drop
+"please help me, can't hear the other person clearly, also pathetic data speeds","Call Drop,Data Speed"
+please refund the extra amount,Billing
+"Double Charged For The Same Service. Also Phone Says No Service, very frustrated","Billing,Network"
+"Service Outage In My Region, And Also Sim Card Not Working","Network,SIM"
+"need help, charged even after cancellation. also sim blocked unexpectedly","Billing,SIM"
+"please help me, i have no service at all. On top of that, data not working properly","Network,Data Speed"
+sim activation is taking too long. also my bill is way too high this month. also network not working at all,"SIM,Billing,Network"
+"unable to have a proper conversation, and also speed test shows very low speeds, really annoyed","Call Drop,Data Speed"
+Sim Not Working Properly,SIM
+why is there no network today,Network
+"do something about it, call quality has degraded badly",Call Drop
+"incoming calls dropping immediately. Also overpaid on my last bill please refund, sort this out","Call Drop,Billing"
+voice call quality is very bad. Also getting only 2G speed on 4G plan,"Call Drop,Data Speed"
+data connection unstable,Data Speed
+"terrible service, why is there no network today",Network
+"terrible service, BALANCE DEDUCTED WITHOUT ANY REASON",Billing
+"PATHETIC DATA SPEEDS, sort this out",Data Speed
+"Mobile Data Is Crawling. Additionally, No Signal In My Area","Data Speed,Network"
+"double charged for the same service, very frustrated",Billing
+"VOICE KEEPS BREAKING UP ON CALLS. ADDITIONALLY, NO CONNECTIVITY AVAILABLE, this is unacceptable","Call Drop,Network"
+"really annoyed, my calls keep failing plus internet keeps disconnecting","Call Drop,Data Speed"
+"sort this out, calls cut out every few minutes",Call Drop
+Calls Dropping Frequently,Call Drop
+sim registration failed,SIM
+Network Problem Since 2 Days,Network
+"very frustrated, charged even after cancellation",Billing
+signal dropping to zero,Network
+"SLOW INTERNET ON MY MOBILE, this is unacceptable",Data Speed
+no connectivity available,Network
+"PLEASE REFUND THE EXTRA AMOUNT, AND ALSO NO SIGNAL IN MY AREA","Billing,Network"
+DOUBLE CHARGED FOR THE SAME SERVICE & PATHETIC DATA SPEEDS,"Billing,Data Speed"
+"fix this asap, lte speed is very poor. additionally, every call drops within seconds","Data Speed,Call Drop"
+"please help me, Can'T Maintain Any Call For Long",Call Drop
+"data connection unstable, and also the sim i received doesn't work","Data Speed,SIM"
+lte speed is very poor,Data Speed
+"CAN'T DOWNLOAD ANYTHING, SPEED IS 0 PLUS SERVICE OUTAGE IN MY REGION","Data Speed,Network"
+"i'm fed up, nt getting any signal since yesterday",Network
+OVERBILLED FOR DATA USAGE,Billing
+"terrible service, coverage is terrible here",Network
+"really annoyed, the bill amount is wrong",Billing
+"sim swap not completed and i need a refund for the extra charge, i'm fed up","SIM,Billing"
+"can't stream anything, too slow and unable to have a proper conversation and my sim has been blocked","Data Speed,Call Drop,SIM"
+"voice call quality is very bad. Additionally, sim card shows invalid","Call Drop,SIM"
+"sort this out, sim card issue after porting",SIM
+"internet speed is very slow. additionally, i need a refund for the extra charge, sort this out","Data Speed,Billing"
+"sort this out, charged even after cancellation",Billing
+I Need A Refund For The Extra Charge,Billing
+"very frustrated, why was i charged more than usual",Billing
+voice keeps breaking up on calls,Call Drop
+call drop issue since yesterday,Call Drop
+my sim stopped working suddenly plus mobile network is not available,"SIM,Network"
+"data speed is terrible, and also voice quality is terrible","Data Speed,Call Drop"
+No signal in my area and facing sim issues since morning,"Network,SIM"
+"fix this asap, voice quality is terrible",Call Drop
+"very frustrated, please activate my sim card. also can't connect to the network. also can't stream anything, too slow","SIM,Network,Data Speed"
+CHARGED FOR A PLAN I DIDN'T SUBSCRIBE TO,Billing
+"very frustrated, INCORRECT BILL CHARGED, AND ALSO CAN'T CONNECT TO THE NETWORK, AND ALSO VOICE KEEPS BREAKING UP ON CALLS","Billing,Network,Call Drop"
+overpaid on my last bill please refund,Billing
+"need help, CONNECTIVITY ISSUES SINCE LAST NIGHT. ON TOP OF THAT, SIM GOT DEACTIVATED AUTOMATICALLY","Network,SIM"
+Overbilled For Data Usage,Billing
+"this is unacceptable, browsing is extremely slow",Data Speed
+my call keeps getting disconnected plus network keeps disconnecting,"Call Drop,Network"
+ported sim is nt working,SIM
+why was i charged more than usual,Billing
+"my call keeps getting disconnected, sort this out",Call Drop
+"my sim stopped working suddenly, and also data is not working at all, this is urgent","SIM,Data Speed"
+"connectivity issues since last night, terrible service",Network
+"balance deducted without any reason. on top of that, sim not detecting in my phone, what kind of service is this","Billing,SIM"
+"DATA IS NOT WORKING AT ALL AND SERVICE OUTAGE IN MY REGION, need help","Data Speed,Network"
+"this is unacceptable, can't even open whatsapp, data too slow",Data Speed
+"CHARGES DON'T MATCH WHAT I USED. ON TOP OF THAT, SIM CARD NOT WORKING, terrible service","Billing,SIM"
+"really annoyed, Lte Speed Is Very Poor",Data Speed
+why is there no network today,Network
+"this is urgent, SPEED TEST SHOWS VERY LOW SPEEDS. ON TOP OF THAT, SIM MALFUNCTION","Data Speed,SIM"
+sim delay in network,SIM
+Network Keeps Disconnecting,Network
+"sort this out, the bill amount is wrong, also my data pack is active but no speed, also call drop issue since yesterday","Billing,Data Speed,Call Drop"
+"CONNECTIVITY ISSUES SINCE LAST NIGHT, i'm fed up",Network
+"this is urgent, why is there no network today",Network
+"FACING SIM ISSUES SINCE MORNING, i'm fed up",SIM
+"this is urgent, Not Getting Any Signal Since Yesterday, Also Data Connection Unstable","Network,Data Speed"
+"my sim has been blocked, and also outgoing calls not connecting","SIM,Call Drop"
+"what kind of service is this, sim card is damaged and not reading & there is no network coverage here","SIM,Network"
+facing sim issues since morning,SIM
+"My Data Pack Is Active But No Speed, this is unacceptable",Data Speed
+"phone says no service. Also having major call drop issues, been waiting for days","Network,Call Drop"
+"calls cut out every few minutes, been waiting for days",Call Drop
+"what kind of service is this, network down in my area plus youtube keeps buffering plus please refund the extra amount","Network,Data Speed,Billing"
+"There Is No Network Coverage Here, terrible service",Network
+"airtel network is down, also esim activation failed","Network,SIM"
+"pls fix it, can't activate my new SIM. Additionally, Billing mismatch in invoice","SIM,Billing"
+"Extra Deduction From My Balance, And Also Slow Internet On My Mobile","Billing,Data Speed"
+"facing sim issues since morning, need help",SIM
+sim says no service,SIM
+"Can'T Stream Anything, Too Slow. On Top Of That, Charges Don'T Match What I Used, very frustrated","Data Speed,Billing"
+"there's an outage in my locality, also slow internet on my mobile","Network,Data Speed"
+"need help, calls are getting cut frequently, also no bars on my phone","Call Drop,Network"
+"inserted the sim but it says invalid, what kind of service is this",SIM
+"this is urgent, INTERNET BARELY WORKS",Data Speed
+"really annoyed, extra deduction from my balance",Billing
+"DATA SPEED IS TERRIBLE, really annoyed",Data Speed
+"OVERBILLED FOR DATA USAGE, this is unacceptable",Billing
+"calls get cut when i move. Additionally, sim problem with connectivity","Call Drop,SIM"
+"Sim Malfunction. Also Incorrect Bill Charged, very frustrated","SIM,Billing"
+why is there no network today,Network
+"do something about it, Data Is Not Working At All",Data Speed
+"pls fix it, sim not activated yet. Also calls get cut when i move. Also i have no service at all","SIM,Call Drop,Network"
+"fix this asap, no bars on my phone",Network
+"calls get cut when i move, very frustrated",Call Drop
+"do something about it, speed test shows very low speeds",Data Speed
+"REFUND NOT PROCESSED YET & EVERY CALL DROPS WITHIN SECONDS, been waiting for days","Billing,Call Drop"
+data connection drops every few minutes,Data Speed
+"this is urgent, charged for a plan i didn't subscribe to and data speed is terrible","Billing,Data Speed"
+"call drop issue since yesterday, do something about it",Call Drop
+can't maintain any call for long,Call Drop
+"fix this asap, Calls Not Going Through Properly And Internet Speed Is Very Slow","Call Drop,Data Speed"
+can't hear the other person clearly. also airtel network is down. also data speed is terrible,"Call Drop,Network,Data Speed"
+"very frustrated, sim blocked unexpectedly. additionally, cannot maintain call connection","SIM,Call Drop"
+my phone can't find any network,Network
+"PHONE SAYS NO SERVICE PLUS WHY IS MY SIM CARD BLOCKED, fix this asap","Network,SIM"
+"pls fix it, the call just died in the middle",Call Drop
+"my phone can't find any network, and also voice call quality is very bad","Network,Call Drop"
+"sort this out, WRONG AMOUNT CHARGED TO MY ACCOUNT",Billing
+i was overcharged on my bill,Billing
+"what kind of service is this, Pathetic Data Speeds",Data Speed
+"no bars on my phone, need help",Network
+charged for a plan i didn't subscribe to,Billing
+"MY PHONE CAN'T FIND ANY NETWORK. ALSO WHY WAS I CHARGED MORE THAN USUAL, terrible service","Network,Billing"
+sim is giving trouble,SIM
+"internet barely works, been waiting for days",Data Speed
+"SIM not activated. On top of that, voice call quality is very bad. On top of that, throttled my data for no reason, need help","SIM,Call Drop,Data Speed"
+"internet keeps disconnecting, pls help me",Data Speed
+charged for a plan i didn't subscribe to,Billing
+"sim card error, please help. On top of that, billing issue with my prepaid plan, this is unacceptable","SIM,Billing"
+"unable to have a proper conversation, this is urgent",Call Drop
+"videos are buffering non-stop, also unable to have a proper conversation","Data Speed,Call Drop"
+"internet keeps disconnecting. On top of that, can't activate my new SIM, terrible service","Data Speed,SIM"
+sim causing network delay,SIM
+"Having Major Call Drop Issues, very frustrated",Call Drop
+sim is blocked for no reason,SIM
+"been waiting for days, not getting any signal since yesterday",Network
+"can't stream anything, too slow, terrible service",Data Speed
+"SIM SWAP NOT COMPLETED, AND ALSO NETWORK OUTAGE SINCE MORNING, AND ALSO EXTRA AMOUNT DEDUCTED","SIM,Network,Billing"
+"network not working at all plus having sim related problems, this is urgent","Network,SIM"
+Charged For A Plan I Didn'T Subscribe To & Esim Activation Failed & My Phone Can'T Find Any Network,"Billing,SIM,Network"
+"ported sim is not working, do something about it",SIM
+DATA IS NOT WORKING AT ALL,Data Speed
+"i'm fed up, POSTPAID BILL HAS ERRORS, ALSO INCOMING CALLS DROPPING IMMEDIATELY","Billing,Call Drop"
+"sort this out, UNABLE TO HAVE A PROPER CONVERSATION",Call Drop
+"my sim stopped wrking suddenly, really annoyed",SIM
+"internet keeps disconnecting, also the sim i received doesn't work, also outgoing calls not connecting","Data Speed,SIM,Call Drop"
+"can't download anything, speed is 0. additionally, calls dropping frequently","Data Speed,Call Drop"
+"this is unacceptable, TOWER SEEMS TO BE DOWN",Network
+mobile network is not available,Network
+"balance deducted without any reason. additionally, my data pack is active but no speed. additionally, sim card shows invalid","Billing,Data Speed,SIM"
+"fix this asap, data conn unstable",Data Speed
+"what kind of service is this, internet keeps disconnecting, and also can't connect to the network","Data Speed,Network"
+airtel network is down,Network
+"charged even after cancellation, sort this out",Billing
+"data is not working at all. On top of that, having sim related problems, fix this asap","Data Speed,SIM"
+SIM NOT DETECTING IN MY PHONE AND NETWORK DOWN IN MY AREA,"SIM,Network"
+mobile data is crawling & overpaid on my last bill please refund,"Data Speed,Billing"
+"i paid extra, need money back",Billing
+CAN'T COMPLETE A SINGLE CALL,Call Drop
+"please resolve this, Wrong Amount Charged To My Account. On Top Of That, Web Pages Take Forever To Load","Billing,Data Speed"
+"i'm fed up, calls get cut when i move",Call Drop
+"sim registration failed, very frustrated",SIM
+"my calls keep failing, do something about it",Call Drop
+"this is unacceptable, sim causing issues",SIM
+Videos Are Buffering Non-Stop,Data Speed
+YOUTUBE KEEPS BUFFERING,Data Speed
+"calls not going through properly. on top of that, i was overcharged on my bill","Call Drop,Billing"
+"fix this asap, airtel network is down & my invoice doesn't match my usage","Network,Billing"
+charged for a plan i didn't subscribe to plus my call keeps getting disconnected,"Billing,Call Drop"
+"can't hear the other person clearly. On top of that, browsing is extremely slow","Call Drop,Data Speed"
+sim not activated,SIM
+"pls fix it, sim delay in network",SIM
+"getting only 2g speed on 4g plan, do something about it",Data Speed
+"network outage since morning, pls fix it",Network
+"please help me, internet barely works",Data Speed
+"I PAID EXTRA, NEED MONEY BACK",Billing
+"this is urgent, they took extra money from me",Billing
+"i'm fed up, MY DATA PACK IS ACTIVE BUT NO SPEED. ALSO PAYMENT WAS DEDUCTED BUT PLAN NOT ACTIVATED","Data Speed,Billing"
+Sim Causing Network Delay,SIM
+"speed test shows very low speeds & can't complete a single call, really annoyed","Data Speed,Call Drop"
+"internet barely works, this is urgent",Data Speed
+"need help, data connection drops every few minutes. also there's an outage in my locality. also unexpected charges on my account","Data Speed,Network,Billing"
+"can't stream anything, too slow",Data Speed
+"i'm fed up, completely offline, no network",Network
+pathetic data speeds,Data Speed
+"really annoyed, overbilled for data usage",Billing
+"sort this out, can't download anything, speed is 0",Data Speed
+"network down in my area. On top of that, calls are getting cut frequently, what kind of service is this","Network,Call Drop"
+phone hangs up by itself during calls,Call Drop
+"sim keeps disconnecting from network. Additionally, calls cut out every few minutes","SIM,Call Drop"
+"completely offline, no network, also call quality has degraded badly, been waiting for days","Network,Call Drop"
+"really annoyed, network keeps disconnecting, also data speed is terrible","Network,Data Speed"
+sim registration failed,SIM
+"fix this asap, why is there no network today",Network
+call drop issue since yesterday,Call Drop
+i was overcharged on my bill,Billing
+unable to have a proper conversation,Call Drop
+"charged even after cancellation. Additionally, data not working properly, need help","Billing,Data Speed"
+STATIC NOISE DURING CALLS,Call Drop
+"CHARGED FOR A PLAN I DIDN'T SUBSCRIBE TO, ALSO SIM CARD IS DAMAGED AND NOT READING, ALSO THE CALL JUST DIED IN THE MIDDLE, do something about it","Billing,SIM,Call Drop"
+internet barely works,Data Speed
+"web pages take forever to load, and also Voice breaks during call","Data Speed,Call Drop"
+the sim i received doesn't work,SIM
+"this is urgent, OVERPAID ON MY LAST BILL PLEASE REFUND, AND ALSO NETWORK PROBLEM SINCE 2 DAYS","Billing,Network"
+sim got deactivated automatically,SIM
+"my bill is way too high this month. On top of that, network not working at all","Billing,Network"
+"this is unacceptable, unable to have a proper conversation. also my data pack is active but no speed. also overbilled for data usage","Call Drop,Data Speed,Billing"
+"why is my sim card blocked. additionally, browsing is extremely slow. additionally, i have no service at all, what kind of service is this","SIM,Data Speed,Network"
+new sim not getting activated,SIM
+"money cut from my account wrongly, really annoyed",Billing
+"billing mismatch in invoice, very frustrated",Billing
+"having sim related problems, need help",SIM
+"postpaid bill has errors and network keeps disconnecting, this is urgent","Billing,Network"
+"phone says no service, pls fix it",Network
+My Phone Shows No Bars,Network
+"tower seems to be down, do something about it",Network
+"very frustrated, why was i charged more than usual and LTE speed is very poor","Billing,Data Speed"
+"throttled my data for no reason. additionally, my phone can't find any network, sort this out","Data Speed,Network"
+LTE speed is very poor,Data Speed
+SIM CAUSING NETWORK DELAY,SIM
+"network down in my area, been waiting for days",Network
+"fix this asap, charged even after cancellation",Billing
+"need help, throttled my data for no reason",Data Speed
+"calls are getting cut frequently, also data speed is terrible, i'm fed up","Call Drop,Data Speed"
+sim activation is taking too long,SIM
+my sim stopped working suddenly,SIM
+"fix this asap, AUDIO BREAKS DURING CALLS & CHARGED FOR A PLAN I DIDN'T SUBSCRIBE TO","Call Drop,Billing"
+call gets dropped mid conversation,Call Drop
+"please refund the extra amount, also there is no network coverage here","Billing,Network"
+"Data Not Working Properly. Also Signal Dropping To Zero, need help","Data Speed,Network"
+"terrible service, SIM BLOCKED UNEXPECTEDLY & THERE'S AN OUTAGE IN MY LOCALITY & BILLING ISSUE WITH MY PREPAID PLAN","SIM,Network,Billing"
+"MY BILL IS WAY TOO HIGH THIS MONTH PLUS MOBILE NETWORK IS NOT AVAILABLE, been waiting for days","Billing,Network"
+"i paid extra, need money back",Billing
+"this is urgent, OVERPAID ON MY LAST BILL PLEASE REFUND",Billing
+"very frustrated, charges don't match what i used",Billing
+"balance deducted without any reason & network outage since morning & voice breaks during call, please resolve this","Billing,Network,Call Drop"
+wrong amount charged to my account & the call just died in the middle & mobile network is not available,"Billing,Call Drop,Network"
+"mobile network is not available, been waiting for days",Network
+"been waiting for days, getting only 2g speed on 4g plan. also can't hear the other person clearly","Data Speed,Call Drop"
+"can't complete a single call, pls fix it",Call Drop
+having sim related problems,SIM
+"please help me, network keeps disconnecting",Network
+"sim swap not completed. on top of that, data not working properly, this is urgent","SIM,Data Speed"
+"been waiting for days, Data connection unstable",Data Speed
+"do something about it, can't complete a single call",Call Drop
+CAN'T COMPLETE A SINGLE CALL,Call Drop
+"sim not activated. additionally, completely offline, no network, been waiting for days","SIM,Network"
+"coverage is terrible here and my internet is extremely slow, please resolve this","Network,Data Speed"
+"Web Pages Take Forever To Load, really annoyed",Data Speed
+why was i charged more than usual,Billing
+"completely offline, no network",Network
+"postpaid bill has errors, really annoyed",Billing
+"can't activate my new SIM plus can't make or receive any calls, no network","SIM,Network"
+"been waiting for days, billing error on my statement",Billing
+overbilled for data usage. Also LTE speed is very poor,"Billing,Data Speed"
+"i'm fed up, postpaid bill has errors",Billing
+"extra amount deducted, sort this out",Billing
+sim not detecting in my phone,SIM
+"sim is showing not registered, pls fix it",SIM
+"esim activation failed, this is urgent",SIM
+"speed test shows very low speeds, do something about it",Data Speed
+call drops every time i try to talk & sim card is damaged and not reading,"Call Drop,SIM"
+"CONNECTIVITY ISSUES SINCE LAST NIGHT, terrible service",Network
+"please help me, can't complete a single call. also ported sim is not working","Call Drop,SIM"
+"i'm fed up, balance deducted without any reason. on top of that, internet speed is very slow","Billing,Data Speed"
+"this is urgent, i was overcharged on my bill",Billing
+"what kind of service is this, Signal Dropping To Zero",Network
+"really annoyed, apps not loading due to slow data",Data Speed
+"pls fix it, can't get online at all",Network
+"what kind of service is this, i was overcharged on my bill",Billing
+"mobile network is not available, need help",Network
+"i'm fed up, OUTGOING CALLS NOT CONNECTING",Call Drop
+"need help, why is there no network today, also internet speed is very slow","Network,Data Speed"
+CALL DISCONNECTS AFTER 2 MINUTES AND INSERTED THE SIM BUT IT SAYS INVALID,"Call Drop,SIM"
+"incorrect bill charged, and also phone says no service","Billing,Network"
+network is completely dead,Network
+"pls fix it, voice quality is terrible",Call Drop
+"calls are getting cut frequently plus completely offline, no network, very frustrated","Call Drop,Network"
+"please resolve this, sim card not working",SIM
+"fix this asap, Data Speed Has Dropped Drastically & Inserted The Sim But It Says Invalid","Data Speed,SIM"
+"been waiting for days, lte speed is very poor. also can't get online at all","Data Speed,Network"
+"calls not going through properly, please resolve this",Call Drop
+"Audio Breaks During Calls, And Also Coverage Is Terrible Here","Call Drop,Network"
+"there's an outage in my locality, sort this out",Network
+SIM KEEPS DISCONNECTING FROM NETWORK,SIM
+"been waiting for days, call gets dropped mid conversation and sim activation is taking too long","Call Drop,SIM"
+"can't download anything, speed is 0. Additionally, outgoing calls nt connecting. Additionally, charged for a plan i didn't subscribe to","Data Speed,Call Drop,Billing"
+not getting any signal since yesterday,Network
+"sim is showing not registered, been waiting for days",SIM
+web pages take forever to load,Data Speed
+"billing issue with my prepaid plan and internet nt working on my phone and phone hangs up by itself during calls, sort this out","Billing,Data Speed,Call Drop"
+"NETWORK OUTAGE SINCE MORNING, ALSO HAVING MAJOR CALL DROP ISSUES, what kind of service is this","Network,Call Drop"
+tower seems to be down,Network
+"been waiting for days, airtel network is down",Network
+"sort this out, overpaid on my last bill please refund. on top of that, every call drops within seconds","Billing,Call Drop"
+call gets dropped mid conversation,Call Drop
+Mobile Network Is Not Available,Network
+"Sim Got Deactivated Automatically, Also Payment Was Deducted But Plan Not Activated, Also Voice Keeps Breaking Up On Calls","SIM,Billing,Call Drop"
+"please help me, data connection unstable",Data Speed
+"this is unacceptable, tower seems to be down",Network
+"fix this asap, throttled my data for no reason",Data Speed
+"fix this asap, voice keeps breaking up on calls, and also apps nt loading due to slow data","Call Drop,Data Speed"
+"THROTTLED MY DATA FOR NO REASON AND SIM BLOCKED UNEXPECTEDLY, please help me","Data Speed,SIM"
+"SIM CARD ERROR, PLEASE HELP, ALSO BILLING ERROR ON MY STATEMENT, sort this out","SIM,Billing"
+"the bill amount is wrong, this is unacceptable",Billing
+"CALL QUALITY HAS DEGRADED BADLY. ADDITIONALLY, APPS NOT LOADING DUE TO SLOW DATA","Call Drop,Data Speed"
+"sort this out, why was i charged more than usual",Billing
+Sim Not Recognized By Phone,SIM
+data connection drops every few minutes. also having major call drop issues,"Data Speed,Call Drop"
+"network keeps disconnecting and please refund the extra amount, been waiting for days","Network,Billing"
+"Sim Is Blocked For No Reason. Also Refund Not Processed Yet, pls fix it","SIM,Billing"
+"SIM ACTIVATION IS TAKING TOO LONG. ALSO AIRTEL NETWORK IS DOWN, what kind of service is this","SIM,Network"
+not getting any signal since yesterday,Network
+"please help me, videos are buffering non-stop plus sim is inactive plus call quality has degraded badly","Data Speed,SIM,Call Drop"
+"very frustrated, voice quality is terrible. additionally, sim causing issues","Call Drop,SIM"
+"this is urgent, sim causing network delay and having major call drop issues and can't get online at all","SIM,Call Drop,Network"
+call gets dropped mid conversation,Call Drop
+my data pack is active but no speed,Data Speed
+voice breaks during call,Call Drop
+"SIGNAL DROPPING TO ZERO, do something about it",Network
+"my internet is extremely slow, pls resolve this",Data Speed
+"need help, sim causing issues",SIM
+4g not working properly,Data Speed
+"can't connect to the network, please resolve this",Network
+the sim i received doesn't work,SIM
+Phone Says No Service & Every Call Drops Within Seconds,"Network,Call Drop"
+DATA CONNECTION DROPS EVERY FEW MINUTES,Data Speed
+"do something about it, THE BILL AMOUNT IS WRONG PLUS CAN'T DOWNLOAD ANYTHING, SPEED IS 0 PLUS SIM NOT WORKING PROPERLY","Billing,Data Speed,SIM"
+"very frustrated, wrong amount charged to my account",Billing
+"need help, not getting any signal since yesterday",Network
+"apps not loading due to slow data, very frustrated",Data Speed
+"completely offline, no network",Network
+Charged Even After Cancellation,Billing
+"this is urgent, Coverage Is Terrible Here",Network
+been without network for hours,Network
+"what kind of service is this, Call Quality Has Degraded Badly & Airtel Network Is Down","Call Drop,Network"
+"my sim stopped working suddenly, really annoyed",SIM
+calls are getting cut frequently plus speed test shows very low speeds plus sim not recognized by phone,"Call Drop,Data Speed,SIM"
+sim blocked unexpectedly,SIM
+"fix this asap, pathetic data speeds",Data Speed
+"calls cut out every few minutes, pls fix it",Call Drop
+"having sim related problems. Additionally, No signal in my area","SIM,Network"
+"what kind of service is this, THERE'S AN OUTAGE IN MY LOCALITY",Network
+"incoming calls dropping immediately. Also my sim has been blocked, need help","Call Drop,SIM"
+"this is urgent, Refund Not Processed Yet",Billing
+unexpected charges on my account,Billing
+"Been Without Network For Hours & Overpaid On My Last Bill Please Refund, this is urgent","Network,Billing"
+"data speed is terrible, and also having major call drop issues, and also charged for a plan i didn't subscribe to, really annoyed","Data Speed,Call Drop,Billing"
+sim is blocked for no reason,SIM
+"need help, Sim Not Working Properly. Also No Signal In My Area. Also My Call Keeps Getting Disconnected","SIM,Network,Call Drop"
+"i'm fed up, tower seems to be down",Network
+the bill amount is wrong,Billing
+can't connect to the network,Network
+"internet not working on my phone, sort this out",Data Speed
+i was overcharged on my bill,Billing
+"sim registration failed, sort this out",SIM
+"sort this out, call quality has degraded badly",Call Drop
+"sim card is damaged and not reading, this is unacceptable",SIM
+"this is urgent, signal dropping to zero and can't activate my new SIM","Network,SIM"
+CHARGES DON'T MATCH WHAT I USED,Billing
+"calls not going through properly, and also web pages take forever to load, and also sim blocked unexpectedly","Call Drop,Data Speed,SIM"
+"Data Is Not Working At All, this is unacceptable",Data Speed
+"can't activate my new sim, please help me",SIM
+"I NEED A REFUND FOR THE EXTRA CHARGE. ADDITIONALLY, SIM IS GIVING TROUBLE, please help me","Billing,SIM"
+"can't connect to the network, and also sim got deactivated automatically, pls fix it","Network,SIM"
+"voice keeps breaking up on calls, and also sim swap not completed, this is unacceptable","Call Drop,SIM"
+"CHARGES DON'T MATCH WHAT I USED, terrible service",Billing
+"sim card error, please help, also why was i charged more than usual, this is urgent","SIM,Billing"
+"do something about it, Charged Even After Cancellation Plus Sim Delay In Network","Billing,SIM"
+"can't even open whatsapp, data too slow",Data Speed
+calls get cut when i move plus i have no service at all,"Call Drop,Network"
+"my data pack is active but no speed, fix this asap",Data Speed
+airtel network is down,Network
+calls are getting cut frequently,Call Drop
+"really annoyed, voice keeps breaking up on calls. on top of that, refund not processed yet","Call Drop,Billing"
+"call gets dropped mid conversation. on top of that, wrong amount charged to my account","Call Drop,Billing"
+"audio breaks during calls, need help",Call Drop
+"this is urgent, EXTRA AMOUNT DEDUCTED",Billing
+"this is urgent, phone says no service, also call disconnects after 2 minutes","Network,Call Drop"
+audio breaks during calls and been without network for hours,"Call Drop,Network"
+"having sim related problems, pls fix it",SIM
+"sim is showing not registered. Additionally, can't download anything, speed is 0","SIM,Data Speed"
+"need help, they took extra money from me and can't hear the other person clearly","Billing,Call Drop"
+"sort this out, charges don't match what i used",Billing
+"voice quality is terrible, i'm fed up",Call Drop
+internet not working on my phone,Data Speed
+"Overpaid On My Last Bill Please Refund. Also Sim Got Deactivated Automatically. Also Been Without Network For Hours, need help","Billing,SIM,Network"
+my bill is way too high this month,Billing
+"sim not recognized by phone, need help",SIM
+"data is not working at all, please resolve this",Data Speed
+"network outage since morning. on top of that, refund not processed yet","Network,Billing"
+"MY CALLS KEEP FAILING, pls fix it",Call Drop
+network problem since 2 days,Network
+"every call drops within seconds. On top of that, can't download anything, speed is 0","Call Drop,Data Speed"
+frequent call failures. also sim not activated yet,"Call Drop,SIM"
+"please help me, FACING SIM ISSUES SINCE MORNING",SIM
+"my invoice doesn't match my usage. Also SIM blocked unexpectedly. Also pages won't load on mobile data, been waiting for days","Billing,SIM,Data Speed"
+got charged twice for the same thing,Billing
+sim is showing not registered plus data speed has dropped drastically,"SIM,Data Speed"
+"Network Problem Since 2 Days, sort this out",Network
+"ESIM ACTIVATION FAILED AND BALANCE DEDUCTED WITHOUT ANY REASON, please help me","SIM,Billing"
+"They Took Extra Money From Me & Sim Got Deactivated Automatically, need help","Billing,SIM"
+THERE IS NO NETWORK COVERAGE HERE,Network
+mobile network is not available,Network
+"5G Speed Is Worse Than 3G, this is unacceptable",Data Speed
+"Facing Sim Issues Since Morning. Also My Call Keeps Getting Disconnected. Also Lte Speed Is Very Poor, please resolve this","SIM,Call Drop,Data Speed"
+"network keeps disconnecting, need help",Network
+"Data Speed Has Dropped Drastically & Sim Causing Issues, sort this out","Data Speed,SIM"
+"this is unacceptable, sim not recognized by phone. additionally, my calls keep failing","SIM,Call Drop"
+"sim is inactive, pls fix it",SIM
+My Invoice Doesn'T Match My Usage,Billing
+"audio breaks during calls. on top of that, my sim has been blocked","Call Drop,SIM"
+my bill is way too high this month,Billing
+"i'm fed up, sim blocked unexpectedly. also charged even after cancellation","SIM,Billing"
+browsing is extremely slow,Data Speed
+"i paid extra, need money back",Billing
+NETWORK KEEPS DISCONNECTING AND INTERNET KEEPS DISCONNECTING,"Network,Data Speed"
+"No connectivity available. Additionally, my sim has been blocked","Network,SIM"
+billing issue with my prepaid plan,Billing
+"payment was deducted but plan not activated, terrible service",Billing
+"sort this out, i paid extra, need money back, also network is completely dead","Billing,Network"
+WHY IS MY SIM CARD BLOCKED,SIM
+calls dropping frequently,Call Drop
+"sim card not working, fix this asap",SIM
+"sim card error, please help, terrible service",SIM
+"phone says no service plus i paid extra, need money back, been waiting for days","Network,Billing"
+charged even after cancellation. also can't complete a single call,"Billing,Call Drop"
+"please help me, Audio Breaks During Calls",Call Drop
+"youtube keeps buffering & no signal in my area, been waiting for days","Data Speed,Network"
+no bars on my phone and new sim not getting activated,"Network,SIM"
+call gets dropped mid conversation,Call Drop
+"speed test shows very low speeds, also calls get cut when i move, terrible service","Data Speed,Call Drop"
+"throttled my data for no reason. On top of that, charged for a plan i didn't subscribe to","Data Speed,Billing"
+"my call keeps getting disconnected, pls fix it",Call Drop
+"browsing is extremely slow. Additionally, every call drops within seconds","Data Speed,Call Drop"
+billing issue with my prepaid plan,Billing
+"pls fix it, call drops every time i try to talk",Call Drop
+"double charged for the same service. on top of that, i have no service at all. on top of that, every call drops within seconds, really annoyed","Billing,Network,Call Drop"
+"No Connectivity Available. Additionally, The Bill Amount Is Wrong","Network,Billing"
+"extra deduction from my balance and mobile network is not available, please resolve this","Billing,Network"
+"mobile data is crawling, terrible service",Data Speed
+"sim card error, please help. on top of that, data connection drops every few minutes","SIM,Data Speed"
+"Billing mismatch in invoice and my phone shows no bars, please help me","Billing,Network"
+"there's an outage in my locality and internet barely works and outgoing calls not connecting, very frustrated","Network,Data Speed,Call Drop"
+my data pack is active but no speed,Data Speed
+"what kind of service is this, CAN'T EVEN OPEN WHATSAPP, DATA TOO SLOW",Data Speed
+My Bill Is Way Too High This Month Plus Sim Is Showing Not Registered Plus Can'T Complete A Single Call,"Billing,SIM,Call Drop"
+"do something about it, PAYMENT WAS DEDUCTED BUT PLAN NOT ACTIVATED",Billing
+data speed has dropped drastically & service outage in my region & sim activation is taking too long,"Data Speed,Network,SIM"
+"i'm fed up, static noise during calls and inserted the sim but it says invalid and unexpected charges on my account","Call Drop,SIM,Billing"
+"really annoyed, call drop issue since yesterday plus overpaid on my last bill please refund plus youtube keeps buffering","Call Drop,Billing,Data Speed"
+my call keeps getting disconnected,Call Drop
+"every call drops within seconds, very frustrated",Call Drop
+"overbilled for data usage, also sim not working properly, sort this out","Billing,SIM"
+double charged for the same service,Billing
+"fix this asap, static noise during calls & there is no network coverage here","Call Drop,Network"
+overbilled for data usage,Billing
+"terrible service, call disconnects after 2 minutes and double charged for the same service","Call Drop,Billing"
+"this is unacceptable, overpaid on my last bill please refund",Billing
+"terrible service, 4G not working properly. Also payment was deducted but plan not activated","Data Speed,Billing"
+"need help, mobile data is crawling",Data Speed
+"4G not working properly. Also phone says no service. Also postpaid bill has errors, been waiting for days","Data Speed,Network,Billing"
+"I Need A Refund For The Extra Charge. On Top Of That, Sim Activation Is Taking Too Long","Billing,SIM"
+LTE speed is very poor,Data Speed
+"lte speed is very poor, what kind of service is this",Data Speed
+"sort this out, CALLS GET CUT WHEN I MOVE",Call Drop
+"please activate my sim card & can't stream anything, too slow","SIM,Data Speed"
+"Speed Test Shows Very Low Speeds, this is urgent",Data Speed
+"my invoice doesn't match my usage, please resolve this",Billing
+"this is unacceptable, my data pack is active but no speed",Data Speed
+"please help me, why is my sim card blocked",SIM
+"sort this out, why is my sim card blocked",SIM
+"do something about it, apps not loading due to slow data",Data Speed
